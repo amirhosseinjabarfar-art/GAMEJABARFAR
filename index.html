@@ -1,0 +1,638 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#070912">
+<meta name="description" content="گروه گیم خانواده جبارفر؛ دنیایی از بازی‌های گروهی، رقابت و هیجان">
+<title>گروه گیم خانواده جبارفر | JABARFAR GAME GROUP</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Estedad:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070912;--panel:#101525;--panel2:#0c1120;--fg:#f7f8ff;--muted:#a1a8bb;--lime:#d6ff36;--pink:#ff3e9d;--cyan:#37f5e4;--violet:#ad83ff;--orange:#ffad55;--line:#ffffff20}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:88px}body{margin:0;background:var(--bg);color:var(--fg);font-family:Estedad,Tahoma,sans-serif;overflow-x:hidden}a{color:inherit;text-decoration:none}button{font:inherit}.wrap{width:min(1190px,91%);margin:auto}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.10;background:repeating-linear-gradient(0deg,transparent 0 5px,#ffffff08 6px,transparent 7px);z-index:30}
+body:after{content:"";position:fixed;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse at 12% 8%,#ff3e9d15,transparent 32%),radial-gradient(ellipse at 90% 45%,#37f5e411,transparent 35%),radial-gradient(ellipse at 50% 100%,#ad83ff0d,transparent 35%)}
+header{height:76px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:5;background:#070912c9;backdrop-filter:blur(14px)}.brand{display:flex;align-items:center;gap:11px;font-weight:900;font-size:14px}.brand-mark{font-size:28px;color:var(--lime);text-shadow:0 0 18px var(--lime)}.brand small{display:block;font:800 8px Arial;letter-spacing:2px;color:var(--muted);margin-top:4px;direction:ltr}.nav{display:flex;gap:23px;font-size:11px;color:#c5cada}.nav a:hover{color:var(--cyan)}.header-btn{padding:10px 15px;border:1px solid var(--cyan);color:var(--cyan);font-size:10px;font-weight:900;box-shadow:0 0 15px #37f5e41b;transition:.2s}.header-btn:hover{background:var(--cyan);color:#071018}
+.hero{min-height:720px;display:flex;align-items:center;justify-content:center;text-align:center;position:relative;padding:75px 0 90px;overflow:hidden}.hero-content{position:relative;z-index:2;width:100%}.eyebrow{font:900 10px Arial;letter-spacing:4px;color:var(--lime);direction:ltr;text-shadow:0 0 12px #d6ff3677}.hero h1{font-size:clamp(46px,8.2vw,105px);font-weight:900;line-height:1.35;letter-spacing:-3px;margin:28px auto 20px;max-width:1050px;text-align:center}.hero h1 span{display:block}.hero-neon{color:var(--cyan);text-shadow:0 0 3px #fff,0 0 10px var(--cyan),0 0 28px #37f5e4bb,0 0 65px #37f5e466;animation:neon 3.2s ease-in-out infinite}.hero-sub{max-width:650px;margin:0 auto;color:#c1c6d4;font-size:13px;line-height:2.3}.hero-actions{display:flex;justify-content:center;gap:12px;flex-wrap:wrap;margin-top:30px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:14px 21px;border:1px solid var(--lime);background:var(--lime);color:#090d13;font-size:11px;font-weight:900;cursor:pointer;transition:.25s}.btn:hover{transform:translateY(-4px);box-shadow:0 0 28px #d6ff3677}.btn.ghost{background:transparent;color:var(--fg);border-color:#ffffff55}.btn.ghost:hover{color:var(--cyan);border-color:var(--cyan);box-shadow:0 0 22px #37f5e433}.orbit{position:absolute;border:1px solid #37f5e426;border-radius:50%;width:510px;height:510px;left:50%;top:50%;transform:translate(-50%,-50%);pointer-events:none}.orbit:before,.orbit:after{content:"";position:absolute;border:1px solid #ff3e9d20;border-radius:50%;inset:40px}.orbit:after{inset:95px;border-color:#d6ff3620}.hero-symbol{position:absolute;font-size:48px;color:var(--pink);text-shadow:0 0 25px var(--pink);animation:float 5s ease-in-out infinite}.hs1{top:16%;right:9%}.hs2{bottom:17%;left:9%;color:var(--cyan);text-shadow:0 0 25px var(--cyan);animation-delay:1.5s}.hs3{top:24%;left:17%;font-size:27px;color:var(--lime);text-shadow:0 0 20px var(--lime);animation-delay:2s}.hs4{bottom:22%;right:17%;font-size:28px;color:var(--violet);text-shadow:0 0 20px var(--violet);animation-delay:.7s}
+.ticker{border-block:1px solid var(--line);padding:14px 0;overflow:hidden;background:#ffffff04}.ticker-track{display:flex;gap:42px;width:max-content;animation:marquee 28s linear infinite;font:900 11px Arial;letter-spacing:2px}.ticker-track b{font-size:18px;color:var(--lime);vertical-align:-2px}
+.section{padding:92px 0}.section-head{display:flex;justify-content:space-between;align-items:end;gap:25px}.section-kicker{font:900 10px Arial;letter-spacing:3px;color:var(--lime);direction:ltr}.section-title{font-size:clamp(34px,5.8vw,64px);line-height:1.35;margin:12px 0 12px;font-weight:900;letter-spacing:-2px}.section-desc{max-width:510px;color:var(--muted);font-size:12px;line-height:2.2;margin:0}.glow-cyan{color:var(--cyan);text-shadow:0 0 18px #37f5e455}.glow-pink{color:var(--pink);text-shadow:0 0 18px #ff3e9d55}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:40px}.stat{border:1px solid var(--line);background:linear-gradient(145deg,#141a2b,#0b0f1a);padding:19px;text-align:center}.stat strong{display:block;font:900 28px Arial;color:var(--cyan);text-shadow:0 0 16px #37f5e477}.stat span{font-size:10px;color:var(--muted)}
+.filters{display:flex;gap:9px;flex-wrap:wrap;margin:34px 0 20px}.filter{border:1px solid #ffffff35;background:#ffffff05;color:#c9cede;padding:9px 15px;font-size:10px;cursor:pointer;transition:.2s}.filter.active,.filter:hover{border-color:var(--cyan);color:var(--cyan);box-shadow:0 0 15px #37f5e422}
+.searchbar{display:flex;align-items:center;gap:10px;border:1px solid var(--line);background:#0d1220;padding:0 15px;max-width:390px;margin-bottom:22px}.searchbar span{color:var(--cyan)}.searchbar input{width:100%;background:transparent;border:0;outline:0;color:white;padding:13px 0;font:11px Estedad}.searchbar input::placeholder{color:#777f93}
+.games{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.game{--accent:var(--cyan);position:relative;min-height:236px;padding:23px 22px;border:1px solid var(--line);background:linear-gradient(145deg,#141a2aee,#0b0f1aee);overflow:hidden;transition:.28s}.game:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:var(--accent);box-shadow:0 0 18px var(--accent)}.game:after{content:attr(data-no);position:absolute;left:12px;bottom:-29px;font:900 90px Arial;color:#ffffff07}.game:hover{transform:translateY(-6px);border-color:var(--accent);box-shadow:0 12px 34px #0008,0 0 22px #ffffff0b}.game-top{display:flex;justify-content:space-between;align-items:center}.game-icon{font-size:32px;color:var(--accent);text-shadow:0 0 17px var(--accent)}.game-code{font:900 8px Arial;letter-spacing:1.5px;color:#818ba1;direction:ltr}.game h3{font-size:21px;margin:14px 0 6px}.game p{font-size:10px;color:#aeb5c7;line-height:2.1;margin:0;min-height:44px}.game-foot{display:flex;justify-content:space-between;align-items:center;margin-top:15px;position:relative;z-index:1}.tag{font:800 8px Arial;letter-spacing:1px;color:var(--accent);direction:ltr}.details-btn{background:transparent;border:0;color:#dce2ef;font-size:10px;cursor:pointer}.details-btn:hover{color:var(--accent)}.empty{display:none;color:var(--muted);font-size:12px;padding:25px;border:1px dashed var(--line);text-align:center;grid-column:1/-1}
+.random-panel{margin-top:25px;padding:24px;border:1px solid #d6ff3655;background:linear-gradient(110deg,#d6ff360b,#37f5e40b);display:flex;justify-content:space-between;align-items:center;gap:20px}.random-panel h3{margin:0 0 5px;font-size:17px}.random-panel p{margin:0;color:var(--muted);font-size:10px;line-height:2}.random-result{color:var(--lime);font-size:19px;font-weight:900;min-width:125px;text-align:center;text-shadow:0 0 16px #d6ff3666}
+.feature-band{padding:70px 0;border-block:1px solid var(--line);background:linear-gradient(110deg,#101728,#0a0e19)}.feature-grid{display:grid;grid-template-columns:1fr 1fr;gap:42px;align-items:center}.feature-grid h2{font-size:clamp(32px,5vw,55px);line-height:1.4;margin:12px 0}.feature-grid p{font-size:12px;color:var(--muted);line-height:2.3}.feature-list{display:grid;grid-template-columns:1fr 1fr;gap:10px}.feature{border:1px solid var(--line);padding:17px;background:#ffffff04}.feature b{display:block;color:var(--cyan);font-size:12px;margin-bottom:5px}.feature span{color:var(--muted);font-size:10px;line-height:2}
+.modes{display:grid;grid-template-columns:repeat(3,1fr);gap:13px;margin-top:35px}.mode{padding:22px;border:1px solid var(--line);background:#ffffff04;min-height:170px}.mode .mode-icon{font-size:25px;color:var(--pink);text-shadow:0 0 14px var(--pink)}.mode h3{font-size:16px;margin:10px 0 5px}.mode p{font-size:10px;line-height:2;color:var(--muted);margin:0}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:36px}.step{border-top:1px solid var(--cyan);padding:17px 13px 10px;background:linear-gradient(180deg,#37f5e40b,transparent)}.step strong{font:900 23px Arial;color:var(--cyan)}.step h3{font-size:13px;margin:10px 0 5px}.step p{font-size:10px;color:var(--muted);line-height:2;margin:0}
+.faq{max-width:850px;margin:32px auto 0;border-top:1px solid var(--line)}.faq-item{border-bottom:1px solid var(--line)}.faq-q{width:100%;display:flex;justify-content:space-between;gap:20px;align-items:center;background:none;border:0;color:white;text-align:right;padding:18px 3px;font:700 12px Estedad;cursor:pointer}.faq-q span:last-child{color:var(--cyan);font:900 20px Arial}.faq-a{display:none;color:var(--muted);font-size:11px;line-height:2.2;padding:0 3px 18px}.faq-item.open .faq-a{display:block}.faq-item.open .faq-q span:last-child{transform:rotate(45deg)}
+.contact{padding:90px 0 100px;text-align:center;position:relative;overflow:hidden}.contact h2{font-size:clamp(37px,6.5vw,72px);line-height:1.35;margin:13px 0}.contact p{max-width:560px;margin:0 auto 25px;color:var(--muted);font-size:12px;line-height:2.3}.handle{display:inline-block;margin-top:17px;border:1px solid #37f5e477;padding:11px 20px;color:var(--cyan);font:900 12px Arial;direction:ltr;letter-spacing:1px;box-shadow:0 0 20px #37f5e41c}
+footer{border-top:1px solid var(--line);padding:22px 0 28px;display:flex;justify-content:space-between;gap:15px;color:#858da2;font-size:10px}footer b{color:#f5f5fa}
+.modal{position:fixed;inset:0;z-index:50;background:#03050bdc;backdrop-filter:blur(10px);display:none;align-items:center;justify-content:center;padding:20px}.modal.show{display:flex}.modal-box{width:min(480px,100%);background:#111827;border:1px solid var(--cyan);box-shadow:0 0 45px #37f5e42b;padding:27px;position:relative}.modal-close{position:absolute;left:15px;top:12px;background:none;border:0;color:#fff;font-size:23px;cursor:pointer}.modal-box h3{font-size:26px;margin:0 0 10px;color:var(--cyan);text-shadow:0 0 15px #37f5e455}.modal-box p{font-size:12px;line-height:2.3;color:#c0c7d6}.modal-meta{font:900 9px Arial;letter-spacing:2px;color:var(--pink);direction:ltr}
+.reveal{opacity:0;transform:translateY(24px);transition:.7s ease}.reveal.in{opacity:1;transform:none}
+@keyframes marquee{to{transform:translateX(48%)}}@keyframes pulse{50%{transform:scale(1.08);text-shadow:0 0 20px var(--lime)}}@keyframes float{0%,100%{transform:translateY(0) rotate(0)}50%{transform:translateY(-15px) rotate(9deg)}}@keyframes neon{0%,100%{text-shadow:0 0 3px #fff,0 0 10px var(--cyan),0 0 28px #37f5e4bb,0 0 65px #37f5e466}50%{text-shadow:0 0 2px #fff,0 0 6px var(--cyan),0 0 17px #37f5e488,0 0 38px #37f5e433}}
+@media(max-width:900px){.games{grid-template-columns:repeat(2,1fr)}.stats{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(2,1fr)}.nav{gap:13px}}
+@media(max-width:700px){.nav{display:none}.hero{min-height:650px}.hero h1{font-size:clamp(43px,10vw,72px);letter-spacing:-2px}.hero-sub{font-size:11px}.orbit{width:370px;height:370px}.hs1{right:3%;top:13%}.hs2{left:3%;bottom:14%}.hs3{left:5%;top:20%}.hs4{right:6%;bottom:18%}.section{padding:70px 0}.section-head{display:block}.section-desc{margin-top:10px}.feature-grid{grid-template-columns:1fr;gap:20px}.modes{grid-template-columns:1fr 1fr}.random-panel{align-items:flex-start;flex-direction:column}.random-result{text-align:right}}
+@media(max-width:480px){header{height:67px}.brand{font-size:12px}.header-btn{font-size:9px;padding:9px}.hero{min-height:600px;padding:55px 0}.hero h1{font-size:43px;line-height:1.5}.hero-sub{font-size:10px}.hero-actions .btn{padding:12px 14px;font-size:10px}.orbit{width:300px;height:300px}.section-title{font-size:40px}.games{grid-template-columns:1fr}.game{min-height:215px}.stats{gap:8px}.stat{padding:14px}.stat strong{font-size:23px}.modes{grid-template-columns:1fr}.steps{gap:8px}.step{padding:14px 10px}.feature-list{gap:8px}.feature{padding:14px 11px}.contact{padding:70px 0}.contact h2{font-size:39px}footer{display:block;line-height:2.5}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;transition:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+
+/* افزوده‌های کاربردی؛ استایل‌های قبلی بدون تغییر باقی مانده‌اند */
+.tools-section{padding:82px 0;background:linear-gradient(180deg,#0a0e19,#0c1220);border-block:1px solid var(--line)}
+.tools-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:15px;margin-top:34px}
+.tool-card{border:1px solid var(--line);background:linear-gradient(145deg,#141b2b,#0b101c);padding:25px;position:relative;overflow:hidden}
+.tool-card:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:var(--tool-accent,var(--cyan));box-shadow:0 0 18px var(--tool-accent,var(--cyan))}
+.tool-card h3{font-size:20px;margin:0 0 7px}.tool-card>p{font-size:10px;color:var(--muted);line-height:2;margin:0 0 20px}
+.tool-form{display:grid;grid-template-columns:1fr 1fr;gap:12px}.tool-field label{display:block;font-size:10px;color:#c1c8d7;margin-bottom:7px}.tool-field input,.tool-field select{width:100%;border:1px solid #ffffff35;background:#080d18;color:white;padding:12px;font:11px Estedad;outline:none;border-radius:0}.tool-field input:focus,.tool-field select:focus{border-color:var(--cyan);box-shadow:0 0 12px #37f5e41d}
+.tool-action{margin-top:15px;width:100%}.tool-output{display:none;margin-top:18px;border-top:1px solid var(--line);padding-top:15px}.tool-output.show{display:block}.tool-output-title{font-size:11px;color:var(--cyan);margin-bottom:10px}.recommend-list{display:grid;gap:8px}.recommend-item{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:11px 13px;border:1px solid #ffffff20;background:#ffffff05}.recommend-item b{font-size:12px}.recommend-item span{font-size:9px;color:var(--muted);text-align:left}.tool-hint{font-size:9px;color:#858da2;line-height:1.9;margin-top:10px}
+.team-result{font-size:11px;line-height:2.2;color:#dbe2ef;white-space:pre-line}.team-result strong{color:var(--lime)}
+@media(max-width:760px){.tools-grid{grid-template-columns:1fr}.tool-card{padding:21px}}
+@media(max-width:420px){.tool-form{grid-template-columns:1fr}}
+
+
+/* ارتقای بصری کارت‌های بازی و انیمیشن‌های پرسش‌های متداول */
+.games{grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.game{
+  min-height:290px;padding:29px 27px 25px;border-radius:4px;
+  background:
+    radial-gradient(ellipse at 90% 8%,color-mix(in srgb,var(--accent) 17%,transparent),transparent 48%),
+    linear-gradient(145deg,#171e31 0%,#0b1020 72%);
+  border:1px solid color-mix(in srgb,var(--accent) 48%,#ffffff18);
+  box-shadow:inset 0 1px 0 #ffffff12,0 12px 30px #0005;
+}
+.game:before{height:3px;background:linear-gradient(90deg,transparent,var(--accent),#fff,var(--accent),transparent);box-shadow:0 0 22px var(--accent)}
+.game:after{font-size:116px;left:15px;bottom:-32px;color:color-mix(in srgb,var(--accent) 11%,transparent)}
+.game:hover{transform:translateY(-9px) scale(1.012);box-shadow:0 18px 38px #0009,0 0 28px color-mix(in srgb,var(--accent) 28%,transparent)}
+.game-top{margin-bottom:7px}
+.game-icon{
+  width:62px;height:62px;display:grid;place-items:center;
+  border:1px solid color-mix(in srgb,var(--accent) 65%,transparent);
+  background:color-mix(in srgb,var(--accent) 12%,#080c17);
+  border-radius:16px;font-size:36px;
+  box-shadow:0 0 24px color-mix(in srgb,var(--accent) 25%,transparent),inset 0 0 18px color-mix(in srgb,var(--accent) 10%,transparent);
+}
+.game h3{font-size:25px;margin:18px 0 8px;text-shadow:0 0 18px color-mix(in srgb,var(--accent) 40%,transparent)}
+.game p{font-size:11px;line-height:2.25;min-height:52px}
+.game-foot{margin-top:20px;padding-top:13px;border-top:1px solid color-mix(in srgb,var(--accent) 24%,transparent)}
+.tag{font-size:9px;text-shadow:0 0 12px var(--accent)}
+.details-btn{border:1px solid color-mix(in srgb,var(--accent) 55%,transparent);padding:8px 12px;color:var(--accent);transition:.25s}
+.details-btn:hover{background:var(--accent);color:#070912;box-shadow:0 0 18px var(--accent)}
+.game:nth-child(6n+1){--accent:#37f5e4}
+.game:nth-child(6n+2){--accent:#ff3e9d}
+.game:nth-child(6n+3){--accent:#ad83ff}
+.game:nth-child(6n+4){--accent:#d6ff36}
+.game:nth-child(6n+5){--accent:#ffad55}
+.game:nth-child(6n){--accent:#4d91ff}
+.game:nth-child(6n+1) .game-icon{color:#37f5e4}
+.game:nth-child(6n+2) .game-icon{color:#ff3e9d}
+.game:nth-child(6n+3) .game-icon{color:#ad83ff}
+.game:nth-child(6n+4) .game-icon{color:#d6ff36}
+.game:nth-child(6n+5) .game-icon{color:#ffad55}
+.game:nth-child(6n) .game-icon{color:#4d91ff}
+
+/* پرسش‌های متداول: باز و بسته شدن نرم، نور و رنگ متنوع */
+.faq{border-top:1px solid #37f5e455}
+.faq-item{
+  position:relative;margin:12px 0;border:1px solid #ffffff20;
+  background:linear-gradient(110deg,#121a2a,#0b1020);
+  overflow:hidden;transition:border-color .3s,box-shadow .3s,transform .3s;
+}
+.faq-item:nth-child(4n+1){--faq-accent:#37f5e4}
+.faq-item:nth-child(4n+2){--faq-accent:#ff3e9d}
+.faq-item:nth-child(4n+3){--faq-accent:#ad83ff}
+.faq-item:nth-child(4n){--faq-accent:#d6ff36}
+.faq-item:before{content:"";position:absolute;right:0;top:0;bottom:0;width:3px;background:var(--faq-accent);box-shadow:0 0 17px var(--faq-accent);transform:scaleY(0);transform-origin:top;transition:transform .35s}
+.faq-item:hover,.faq-item.open{
+  border-color:color-mix(in srgb,var(--faq-accent) 70%,transparent);
+  box-shadow:0 0 24px color-mix(in srgb,var(--faq-accent) 16%,transparent);
+  transform:translateY(-2px);
+}
+.faq-item.open:before{transform:scaleY(1)}
+.faq-q{
+  position:relative;z-index:1;padding:22px 20px;
+  transition:color .25s,background .25s;
+}
+.faq-q:hover,.faq-item.open .faq-q{color:var(--faq-accent);background:color-mix(in srgb,var(--faq-accent) 7%,transparent)}
+.faq-q span:last-child{
+  width:30px;height:30px;display:grid;place-items:center;flex:none;
+  border:1px solid color-mix(in srgb,var(--faq-accent) 65%,transparent);
+  border-radius:50%;color:var(--faq-accent);
+  transition:transform .45s cubic-bezier(.2,.8,.2,1),background .3s,box-shadow .3s;
+}
+.faq-item.open .faq-q span:last-child{
+  transform:rotate(135deg);background:var(--faq-accent);color:#070912;
+  box-shadow:0 0 19px var(--faq-accent);
+}
+/* display:block لازم است تا max-height و opacity واقعاً انیمیشن شوند */
+.faq-a{
+  display:block;max-height:0;opacity:0;overflow:hidden;
+  padding:0 20px;color:#b8c2d5;line-height:2.4;
+  transform:translateY(-9px);
+  transition:max-height .55s cubic-bezier(.2,.75,.25,1),opacity .35s ease,transform .45s ease,padding .4s ease;
+}
+.faq-item.open .faq-a{
+  display:block;max-height:260px;opacity:1;
+  padding:0 20px 20px;transform:translateY(0);
+}
+@media(max-width:900px){.games{grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}}
+@media(max-width:480px){.games{grid-template-columns:1fr;gap:13px}.game{min-height:255px;padding:23px}.game h3{font-size:23px}.game-icon{width:56px;height:56px}.faq-q{padding:17px 14px}.faq-a,.faq-item.open .faq-a{padding-left:14px;padding-right:14px}}
+
+
+/* صفحات مستقل درون همان فایل */
+.app-page{display:none;min-height:calc(100vh - 150px);padding:54px 0 90px;position:relative;overflow:hidden}
+.app-page.active{display:block;animation:pageIn .55s cubic-bezier(.2,.8,.2,1) both}
+@keyframes pageIn{from{opacity:0;transform:translateY(22px);filter:blur(5px)}to{opacity:1;transform:none;filter:blur(0)}}
+.page-shell{width:min(1100px,91%);margin:auto;position:relative;z-index:1}
+.page-topline{display:flex;align-items:center;justify-content:space-between;gap:15px;flex-wrap:wrap;margin-bottom:28px}
+.back-home,.page-chip{border:1px solid #ffffff2c;background:#ffffff08;color:#dce5f5;padding:10px 15px;font-size:10px;cursor:pointer}
+.back-home:hover{border-color:var(--cyan);color:var(--cyan);box-shadow:0 0 20px #37f5e422}
+.page-kicker{font:900 10px Arial;letter-spacing:3px;color:var(--lime);direction:ltr}
+.page-title{font-size:clamp(38px,7vw,76px);line-height:1.35;margin:12px 0 10px;font-weight:900}
+.page-lead{max-width:780px;color:#b9c3d6;font-size:13px;line-height:2.4}
+.neon-panel{position:relative;border:1px solid #37f5e455;background:radial-gradient(ellipse at 90% 0%,#37f5e414,transparent 42%),linear-gradient(145deg,#141c30,#090e1b);box-shadow:0 18px 55px #0007,inset 0 1px #ffffff12;padding:clamp(20px,4vw,36px);overflow:hidden}
+.neon-panel:before{content:"";position:absolute;inset:0 0 auto;height:2px;background:linear-gradient(90deg,transparent,var(--cyan),#fff,var(--pink),transparent);box-shadow:0 0 20px var(--cyan)}
+.page-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:28px}
+.info-tile{border:1px solid #ffffff20;background:#ffffff05;padding:20px;position:relative}
+.info-tile h3{font-size:17px;margin:0 0 9px;color:var(--cyan)}
+.info-tile p,.info-tile li{font-size:11px;color:#b8c2d4;line-height:2.3}
+.info-tile ul,.info-tile ol{padding-right:20px;margin:8px 0}
+.game-detail-hero{display:grid;grid-template-columns:130px 1fr;gap:25px;align-items:center}
+.game-emblem{width:125px;height:125px;border:1px solid var(--game-accent,#37f5e4);display:grid;place-items:center;font-size:62px;color:var(--game-accent,#37f5e4);background:color-mix(in srgb,var(--game-accent,#37f5e4) 10%,#080d18);box-shadow:0 0 35px color-mix(in srgb,var(--game-accent,#37f5e4) 22%,transparent),inset 0 0 25px #ffffff08;animation:emblemPulse 3s ease-in-out infinite}
+@keyframes emblemPulse{50%{transform:translateY(-5px) rotate(3deg);box-shadow:0 0 48px color-mix(in srgb,var(--game-accent,#37f5e4) 40%,transparent)}}
+.detail-section-title{font-size:25px;margin:45px 0 15px}
+.detail-steps{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.detail-step{display:flex;gap:13px;border:1px solid #ffffff1c;background:#ffffff05;padding:17px}
+.detail-step b{font:900 22px Arial;color:var(--game-accent,var(--cyan));text-shadow:0 0 15px var(--game-accent,var(--cyan))}
+.detail-step span{font-size:11px;line-height:2.2;color:#bdc6d7}
+.detail-faq{margin-top:16px}
+.detail-faq .faq-item{border-color:#ffffff20}
+.detail-faq .faq-a{max-height:0}
+.detail-faq .faq-item.open .faq-a{max-height:280px}
+.timer-layout{display:grid;grid-template-columns:1fr .8fr;gap:18px;margin-top:28px;align-items:stretch}
+.timer-display{display:grid;place-items:center;min-height:300px;text-align:center;background:radial-gradient(circle,#37f5e414,transparent 58%),#080d18;border:1px solid #37f5e455;box-shadow:inset 0 0 45px #37f5e40b}
+.timer-digits{font:900 clamp(58px,10vw,100px)/1 Estedad,Tahoma,sans-serif;color:var(--cyan);font-variant-numeric:tabular-nums;letter-spacing:2px;text-shadow:0 0 8px #fff,0 0 25px var(--cyan),0 0 65px #37f5e477;direction:ltr}
+.timer-state{font-size:11px;color:#aeb9cb;margin-top:15px}
+.timer-controls{display:flex;gap:9px;flex-wrap:wrap;margin-top:20px}
+.timer-controls .btn{flex:1;min-width:100px}
+.timer-settings{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:16px}
+.timer-settings label{font-size:10px;color:#bdc6d7;display:block;margin-bottom:7px}
+.timer-settings input{width:100%;padding:12px;background:#070c17;color:white;border:1px solid #ffffff30;font:14px Estedad;outline:none}
+.timer-settings input:focus{border-color:var(--cyan);box-shadow:0 0 15px #37f5e422}
+.timer-presets{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.timer-presets button{border:1px solid #37f5e455;color:var(--cyan);background:#37f5e40b;padding:8px 12px;font:10px Estedad;cursor:pointer}
+.timer-presets button:hover{background:var(--cyan);color:#071018}
+.wheel-layout{display:grid;grid-template-columns:1fr .75fr;gap:25px;align-items:center;margin-top:30px}
+.wheel-stage{display:grid;place-items:center;position:relative;padding:20px}
+.wheel-pointer{position:absolute;top:7px;z-index:3;width:0;height:0;border-left:17px solid transparent;border-right:17px solid transparent;border-top:34px solid #fff;filter:drop-shadow(0 0 9px var(--pink))}
+.wheel-disc{width:min(100%,490px);aspect-ratio:1;border-radius:50%;border:7px solid #d8e6ff;background:#111;box-shadow:0 0 0 2px #37f5e477,0 0 28px #37f5e455,0 0 75px #ff3e9d22;transition:transform 5.2s cubic-bezier(.12,.72,.12,1);position:relative;overflow:hidden}
+.wheel-disc canvas{width:100%;height:100%;display:block;border-radius:50%}
+.wheel-hub{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);width:74px;height:74px;border-radius:50%;display:grid;place-items:center;background:#080d18;border:3px solid #fff;color:var(--lime);font-size:24px;box-shadow:0 0 25px #d6ff3688;z-index:2}
+.wheel-result{min-height:100px;margin-top:18px;padding:18px;border:1px solid #ff3e9d55;background:#ff3e9d0b;text-align:center}
+.wheel-result small{display:block;color:#aeb8cb;font-size:10px}
+.wheel-result strong{display:block;color:var(--pink);font-size:25px;margin-top:7px;text-shadow:0 0 18px #ff3e9d66}
+.wheel-action{width:100%;margin-top:15px;background:var(--pink);border-color:var(--pink);color:white}
+.wheel-list{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}
+.wheel-list span{font-size:9px;color:#c5cede;border:1px solid #ffffff20;padding:6px 9px;background:#ffffff06}
+.app-footer-note{color:#8994aa;font-size:10px;line-height:2.1;margin-top:25px}
+@media(max-width:760px){.page-grid,.timer-layout,.wheel-layout{grid-template-columns:1fr}.game-detail-hero{grid-template-columns:80px 1fr;gap:15px}.game-emblem{width:78px;height:78px;font-size:39px}.detail-steps{grid-template-columns:1fr}.timer-display{min-height:230px}.wheel-stage{padding:12px}.wheel-disc{width:min(100%,390px)}}
+@media(max-width:480px){.app-page{padding:32px 0 65px}.page-title{font-size:40px}.page-lead{font-size:11px}.timer-settings{grid-template-columns:1fr 1fr}.timer-controls .btn{min-width:90px;padding:12px}.wheel-hub{width:58px;height:58px}}
+
+</style>
+</head>
+<body>
+<header class="wrap">
+<a class="brand" href="#home"><span class="brand-mark">✳</span><span>گروه گیم خانواده جبارفر<small>JABARFAR FAMILY GAME GROUP</small></span></a>
+<nav class="nav"><a href="#games">بازی‌ها</a><a href="#formats">سبک دورهمی</a><a href="#how">راهنمای انتخاب</a><a href="#faq">سؤالات</a><a href="#timer" data-app-page="timer">⏱ تایمر</a><a href="#wheel" data-app-page="wheel">✦ گردونه</a></nav>
+<a class="header-btn" href="#games">کشف بازی‌ها ↗</a>
+</header>
+<main id="home">
+<section class="wrap hero">
+<div class="orbit"></div><span class="hero-symbol hs1">✳</span><span class="hero-symbol hs2">⌁</span><span class="hero-symbol hs3">✦</span><span class="hero-symbol hs4">◇</span>
+<div class="hero-content">
+<div class="eyebrow">THE FAMILY GAME EXPERIENCE / EST. 2026</div>
+<h1><span class="hero-neon">گروه گیم خانواده</span><span class="hero-neon">جبارفر</span></h1>
+<p class="hero-sub">یک جمع، کلی بازی، رقابت‌های فراموش‌نشدنی. دنیایی از بازی‌های گروهی، معمایی، سرعتی و نقش‌آفرینی برای پیدا کردن هیجان بعدی دورهمی شما.</p>
+<div class="hero-actions"><a class="btn" href="#games">ورود به دنیای بازی‌ها <span>↙</span></a><button class="btn ghost" id="heroRandom">یک بازی شانسی انتخاب کن ✦</button><a class="btn ghost" href="#timer" data-app-page="timer">⏱ تایمر اختصاصی</a><a class="btn ghost" href="#wheel" data-app-page="wheel">✦ گردونه بازی‌ها</a></div>
+</div></section>
+<div class="ticker"><div class="ticker-track"><span>FAMILY GAME NIGHT <b>✳</b></span><span>THINK / PLAY / WIN <b>✳</b></span><span>STRATEGY • MYSTERY • SPEED <b>✳</b></span><span>JABARFAR GAME GROUP <b>✳</b></span><span>FAMILY GAME NIGHT <b>✳</b></span><span>THINK / PLAY / WIN <b>✳</b></span></div></div>
+<section class="wrap section" id="games">
+<div class="section-head"><div><div class="section-kicker">01 / THE GAME ARCHIVE</div><h2 class="section-title reveal">آرشیو بازی‌ها؛<br><span class="glow-cyan">انتخاب با شماست.</span></h2></div><p class="section-desc reveal">بازی موردعلاقه‌ات رو پیدا کن، دسته‌بندی‌ها رو بررسی کن و برای آشنایی بیشتر روی معرفی هر بازی بزن.</p></div>
+<div class="stats reveal"><div class="stat"><strong>12+</strong><span>عنوان بازی گروهی</span></div><div class="stat"><strong>04</strong><span>سبک اصلی بازی</span></div><div class="stat"><strong>∞</strong><span>ترکیب‌های متفاوت دورهمی</span></div><div class="stat"><strong>01</strong><span>هدف؛ ساختن لحظه‌های خوب</span></div></div>
+<div class="filters" id="filters">
+<button class="filter active" data-filter="all">همه بازی‌ها</button><button class="filter" data-filter="mystery">معمایی و نقش مخفی</button><button class="filter" data-filter="speed">سرعتی و زمان‌دار</button><button class="filter" data-filter="words">کلمه و خلاقیت</button><button class="filter" data-filter="party">دورهمی و رقابتی</button>
+</div>
+<label class="searchbar"><span>⌕</span><input id="gameSearch" type="search" placeholder="جست‌وجوی نام بازی..."></label>
+<div class="games" id="gameGrid">
+<article class="game reveal" data-no="01" data-category="party" data-name="جوکر" data-desc="رقابت در اجرای چالش‌ها، مدیریت امتیاز و حفظ تمرکز. بازیکنان باید در موقعیت‌های مختلف خلاقیت و کنترل خود را نشان دهند."><div class="game-top"><span class="game-icon">♛</span><span class="game-code">CHALLENGE / 01</span></div><h3>جوکر</h3><p>چالش‌های متنوع، رقابت امتیازی و لحظه‌هایی که حفظ جدیت خودش یک بازی است.</p><div class="game-foot"><span class="tag">CHALLENGE • FUN</span><button class="details-btn">جزئیات بازی ↗</button></div></article>
+<article class="game reveal" data-no="02" data-category="mystery" data-name="مافیا" data-desc="بازی استدلال، گفت‌وگو و نقش‌های پنهان. شهروندان و گروه مافیا تلاش می‌کنند با تحلیل حرف‌ها و رفتارها به هدف خود برسند."><div class="game-top"><span class="game-icon">◉</span><span class="game-code">SOCIAL DEDUCTION / 02</span></div><h3>مافیا</h3><p>نقش‌های مخفی، مذاکره، استدلال و تصمیم‌هایی که سرنوشت بازی را عوض می‌کنند.</p><div class="game-foot"><span class="tag">BLUFF • LOGIC</span><button class="details-btn">جزئیات بازی ↗</button></div></article>
+<article class="game reveal" data-no="03" data-category="mystery" data-name="جاسوس" data-desc="همه بازیکنان به‌جز جاسوس از مکان یا موضوع مشترکی خبر دارند. با پرسش‌های دقیق باید جاسوس را پیدا کنند؛ جاسوس هم تلاش می‌کند موضوع را حدس بزند."><div class="game-top"><span class="game-icon">⌖</span><span class="game-code">HIDDEN ROLE / 03</span></div><h3>جاسوس</h3><p>یک نفر بی‌خبر است؛ سؤال‌های هوشمندانه بپرسید و هویت مخفی را کشف کنید.</p><div class="game-foot"><span class="tag">MYSTERY • QUESTIONS</span><button class="details-btn">جزئیات بازی ↗</button></div></article>
+<article class="game reveal" data-no="04" data-category="words" data-name="خر در چمن" data-desc="یک بازی گروهی کلامی و سرگرم‌کننده که در آن دقت به سرنخ‌ها، هماهنگی و سرعت واکنش اهمیت دارد. شیوه اجرای دقیق می‌تواند با نسخه انتخابی گروه هماهنگ شود."><div class="game-top"><span class="game-icon">⌘</span><span class="game-code">WORD GAME / 04</span></div><h3>خر در چمن</h3><p>بازی کلامی و گروهی؛ دقت به سرنخ‌ها و هماهنگی با جمع اهمیت دارد.</p><div class="game-foot"><span class="tag">WORDPLAY • FOCUS</span><button class="details-btn">جزئیات بازی ↗</button></div></article>
+<article class="game reveal" data-no="05" data-category="speed" data-name="۷ ثانیه‌ای" data-desc="بازیکن باید در زمانی کوتاه به یک موضوع پاسخ‌های متعدد یا مناسب بدهد. سرعت فکر و حضور ذهن نقش اصلی را دارد."><div class="game-top"><span class="game-icon">◷</span><span class="game-code">TIMED ROUND / 05</span></div><h3>۷ ثانیه‌ای</h3><p>زمان محدود، سؤال‌های سریع و پاسخ‌هایی که باید قبل از تمام شدن وقت برسند.</p><div class="game-foot"><span class="tag">SPEED • QUICK THINKING</span><button class="details-btn">جزئیات بازی ↗</button></div></article>
+<article class="game reveal" data-no="06" data-category="speed" data-name="بمب" data-desc="یک چالش زمان‌دار برای پاسخ‌دادن یا انجام مأموریت‌های ساده پیش از پایان زمان. نسخه و قوانین اجرا را گروه مشخص می‌کند."><div class="game-top"><span class="game-icon">⏣</span><span class="game-code">TIME PRESSURE / 06</span></div><h3>بمب</h3><p>هیجان زمان‌دار و تصمیم سریع؛ نوبت‌ها را مدیریت کنید و تمرکزتان را نگه دارید.</p><div class="game-foot"><span class="tag">TIMING • TEAM PLAY</span><button class="details-btn">جزئیات بازی ↗</button></div></article>
+<article class="game reveal" data-no="07" data-category="party" data-name="پانتومیم" data-desc="یک نفر بدون صحبت کردن مفهوم یا عبارت را اجرا می‌کند و هم‌تیمی‌ها باید آن را حدس بزنند."><div class="game-top"><span class="game-icon">✧</span><span class="game-code">ACTING / 07</span></div><h3>پانتومیم</h3><p>بدون گفتن حتی یک کلمه، مفهوم را اجرا کن تا گروهت حدس بزند.</p><div class="game-foot"><span class="tag">ACTING • TEAM</span><button class="details-btn">جزئیات بازی ↗</button></div></article>
+<article class="game reveal" data-no="08" data-category="words" data-name="اسم فامیل سرعتی" data-desc="نسخه‌ای پرشتاب از اسم‌فامیل؛ بازیکنان در زمان تعیین‌شده باید برای دسته‌های مختلف کلمه پیدا کنند."><div class="game-top"><span class="game-icon">Ａ</span><span class="game-code">WORD RACE / 08</span></div><h3>اسم‌فامیل سرعتی</h3><p>حافظه و سرعت واژه‌یابی در یک رقابت سریع و پرانرژی.</p><div class="game-foot"><span class="tag">WORDS • SPEED</span><button class="details-btn">جزئیات بازی ↗</button></div></article>
+<article class="game reveal" data-no="09" data-category="mystery" data-name="حدس شخصیت" data-desc="با پرسش‌های محدود و پاسخ‌های بله یا خیر، شخصیت یا فرد انتخاب‌شده را شناسایی کنید."><div class="game-top"><span class="game-icon">◈</span><span class="game-code">GUESS WHO / 09</span></div><h3>حدس شخصیت</h3><p>با چند سؤال هوشمندانه، شخصیت پنهان را زودتر از بقیه پیدا کن.</p><div class="game-foot"><span class="tag">GUESS • LOGIC</span><button class="details-btn">جزئیات بازی ↗</button></div></article>
+<article class="game reveal" data-no="10" data-category="words" data-name="کلمه ممنوعه" data-desc="یک واژه باید به هم‌تیمی‌ها منتقل شود، اما استفاده از چند کلمه مشخص ممنوع است."><div class="game-top"><span class="game-icon">⊘</span><span class="game-code">FORBIDDEN WORD / 10</span></div><h3>کلمه ممنوعه</h3><p>توضیح بده، اما از کلمات ممنوع استفاده نکن؛ خلاقیتت را به چالش بکش.</p><div class="game-foot"><span class="tag">VOCABULARY • TEAM</span><button class="details-btn">جزئیات بازی ↗</button></div></article>
+<article class="game reveal" data-no="11" data-category="party" data-name="حقیقت یا چالش" data-desc="بازیکنان بین پاسخ‌دادن به یک پرسش مناسب جمع یا انجام یک چالش بی‌خطر و محترمانه انتخاب می‌کنند."><div class="game-top"><span class="game-icon">◇</span><span class="game-code">GROUP GAME / 11</span></div><h3>حقیقت یا چالش</h3><p>پرسش‌های جالب و مأموریت‌های بی‌خطر برای گرم شدن فضای دورهمی.</p><div class="game-foot"><span class="tag">QUESTIONS • PARTY</span><button class="details-btn">جزئیات بازی ↗</button></div></article>
+<article class="game reveal" data-no="12" data-category="party" data-name="کی بیشتر احتمال داره" data-desc="یک موقعیت مطرح می‌شود و اعضای گروه انتخاب می‌کنند کدام نفر بیشتر با آن موقعیت جور است؛ بهتر است سؤال‌ها دوستانه و محترمانه باشند."><div class="game-top"><span class="game-icon">◎</span><span class="game-code">VOTING / 12</span></div><h3>کی بیشتر احتمال داره؟</h3><p>رأی‌گیری‌های بامزه و شناخت بیشتر اعضای گروه با سؤال‌های دوستانه.</p><div class="game-foot"><span class="tag">VOTING • SOCIAL</span><button class="details-btn">جزئیات بازی ↗</button></div></article>
+<div class="empty" id="emptyState">بازی‌ای با این نام پیدا نشد؛ عبارت دیگری را امتحان کن.</div>
+</div>
+<div class="random-panel reveal"><div><h3>نمی‌دونی چی بازی کنید؟</h3><p>انتخاب تصادفی را بزن تا یک پیشنهاد از آرشیو بازی‌ها نمایش داده شود.</p></div><div class="random-result" id="randomResult">؟ ؟ ؟</div><button class="btn" id="randomBtn">انتخاب شانسی ✦</button></div>
+</section>
+
+<section class="tools-section" id="smart-tools">
+<div class="wrap">
+<div class="section-kicker">SMART TOOLS / FOR YOUR GAME NIGHT</div>
+<h2 class="section-title reveal">ابزارهای هوشمند<br><span class="glow-cyan">برای دورهمی شما.</span></h2>
+<p class="section-desc reveal">چند ابزار ساده و کاربردی برای اینکه سریع‌تر بازی مناسب جمع‌تان را پیدا کنید و تیم‌ها را منظم تقسیم کنید.</p>
+<div class="tools-grid">
+<div class="tool-card reveal" style="--tool-accent:var(--cyan)">
+<h3>چند نفرین؟</h3>
+<p>تعداد بازیکنان را وارد کنید تا بر اساس تعداد نفرات، زمان و سبک دلخواه‌تان بازی‌های مناسب پیشنهاد شوند.</p>
+<div class="tool-form">
+<div class="tool-field"><label for="playerCount">تعداد بازیکنان</label><input id="playerCount" type="number" min="2" max="40" value="6" inputmode="numeric" placeholder="مثلاً ۶ نفر"></div>
+<div class="tool-field"><label for="gameDuration">چقدر زمان دارید؟</label><select id="gameDuration"><option value="short">کمتر از ۱۵ دقیقه</option><option value="medium" selected>۱۵ تا ۳۰ دقیقه</option><option value="long">بیشتر از ۳۰ دقیقه</option><option value="any">فرقی نمی‌کند</option></select></div>
+<div class="tool-field" style="grid-column:1/-1"><label for="gameMood">چه سبکی دوست دارید؟</label><select id="gameMood"><option value="any">فرقی نمی‌کند؛ هرچی جذاب‌تر!</option><option value="mystery">معمایی و نقش مخفی</option><option value="speed">سرعتی و زمان‌دار</option><option value="words">کلمه و خلاقیت</option><option value="party">دورهمی و رقابتی</option></select></div>
+</div>
+<button class="btn tool-action" id="recommendGames">پیشنهاد بازی مناسب جمع ما ✦</button>
+<div class="tool-output" id="recommendOutput" aria-live="polite"><div class="tool-output-title" id="recommendTitle"></div><div class="recommend-list" id="recommendList"></div></div>
+<div class="tool-hint">پیشنهادها راهنمای اولیه‌اند؛ تعداد مناسب بازیکنان و مدت هر بازی به نسخه و قوانین انتخابی گروه بستگی دارد.</div>
+</div>
+<div class="tool-card reveal" style="--tool-accent:var(--pink)">
+<h3>تقسیم هوشمند تیم‌ها</h3>
+<p>تعداد نفرات و تعداد تیم‌ها را وارد کنید تا یک تقسیم‌بندی متعادل و آماده داشته باشید.</p>
+<div class="tool-form">
+<div class="tool-field"><label for="teamPlayers">تعداد بازیکنان</label><input id="teamPlayers" type="number" min="2" max="40" value="8" inputmode="numeric"></div>
+<div class="tool-field"><label for="teamCount">تعداد تیم‌ها</label><select id="teamCount"><option value="2">۲ تیم</option><option value="3">۳ تیم</option><option value="4">۴ تیم</option><option value="5">۵ تیم</option></select></div>
+</div>
+<button class="btn tool-action" id="makeTeams" style="background:var(--pink);border-color:var(--pink);color:white">تقسیم بازیکنان ↗</button>
+<div class="tool-output" id="teamOutput" aria-live="polite"><div class="tool-output-title">تقسیم پیشنهادی</div><div class="team-result" id="teamResult"></div></div>
+<div class="tool-hint">نام بازیکنان را می‌توانید بعداً در هر تیم جایگزین شماره‌ها کنید؛ اختلاف تعداد تیم‌ها حداکثر یک نفر خواهد بود.</div>
+</div>
+</div>
+</div>
+</section>
+
+<section class="feature-band" id="formats"><div class="wrap feature-grid">
+<div class="reveal"><div class="section-kicker">02 / GAME NIGHT MODES</div><h2>هر دورهمی،<br><span class="glow-pink">یک حال‌وهوای تازه.</span></h2><p>بازی‌ها را می‌توانید با توجه به تعداد افراد، فضای جمع و زمانی که دارید انتخاب کنید. این بخش کمک می‌کند سبک مناسب دورهمی‌تان را سریع‌تر پیدا کنید.</p></div>
+<div class="feature-list reveal"><div class="feature"><b>01 / رقابت تیمی</b><span>برای جمع‌هایی که از همکاری و امتیازگیری لذت می‌برند.</span></div><div class="feature"><b>02 / نقش مخفی</b><span>برای طرفداران تحلیل، گفت‌وگو و کشف هویت‌ها.</span></div><div class="feature"><b>03 / سرعت و تمرکز</b><span>برای دورهایی کوتاه با پاسخ‌های فوری و زمان محدود.</span></div><div class="feature"><b>04 / خلاقیت و کلمات</b><span>برای بازی با واژه‌ها، اجرا و حدس‌زدن.</span></div></div>
+</div></section>
+<section class="wrap section" id="how"><div class="section-kicker">03 / PICK YOUR NEXT GAME</div><h2 class="section-title reveal">چطور بازی مناسب<br><span class="glow-cyan">جمع‌تون رو پیدا کنید؟</span></h2>
+<div class="steps"><div class="step reveal"><strong>01</strong><h3>تعداد نفرات</h3><p>تعداد افراد حاضر را در نظر بگیرید و بازی‌ای انتخاب کنید که همه فرصت مشارکت داشته باشند.</p></div><div class="step reveal"><strong>02</strong><h3>حال‌وهوای جمع</h3><p>ببینید جمع شما بیشتر اهل معماست، رقابت سرعتی یا بازی‌های کلامی.</p></div><div class="step reveal"><strong>03</strong><h3>زمان بازی</h3><p>برای شروع دورهمی، بازی کوتاه انتخاب کنید و در ادامه سراغ گزینه‌های طولانی‌تر بروید.</p></div><div class="step reveal"><strong>04</strong><h3>قوانین روشن</h3><p>پیش از شروع، قوانین و نقش‌ها را برای همه توضیح دهید تا رقابت منصفانه باشد.</p></div></div>
+</section>
+<section class="wrap section" id="faq"><div class="section-kicker">04 / QUICK QUESTIONS</div><h2 class="section-title reveal">سؤالات <span class="glow-pink">متداول</span></h2>
+<div class="faq reveal">
+<div class="faq-item"><button class="faq-q"><span>این سایت برای ثبت‌نام مسابقه یا خرید بلیت است؟</span><span>＋</span></button><div class="faq-a">خیر؛ این سایت فقط برای معرفی بازی‌های گروهی و آشنایی با آن‌هاست. هیچ فروش بلیت، پرداخت یا ثبت‌نام رویدادی در سایت انجام نمی‌شود.</div></div>
+<div class="faq-item"><button class="faq-q"><span>چطور یک بازی جدید پیشنهاد بدهم؟</span><span>＋</span></button><div class="faq-a">از بخش پیشنهاد بازی وارد روبیکا شوید و نام بازی و توضیح کوتاهی درباره آن را ارسال کنید.</div></div>
+<div class="faq-item"><button class="faq-q"><span>آیا قوانین کامل همه بازی‌ها در سایت قرار دارد؟</span><span>＋</span></button><div class="faq-a">در حال حاضر این صفحه برای معرفی کوتاه بازی‌ها طراحی شده است. جزئیات هر بازی می‌تواند با نسخه و توافق گروه شما متفاوت باشد.</div></div>
+</div></section>
+<section class="contact" id="suggest"><div class="wrap"><div class="eyebrow">SEND YOUR GAME IDEA</div><h2>یک بازی تازه<br><span class="hero-neon">به ما معرفی کن.</span></h2><p>اگر بازی گروهی جذابی می‌شناسی که جایش در این آرشیو خالی است، پیشنهادت را در روبیکا برای ما بفرست.</p><a class="btn" href="https://rubika.ir/amirtbpedit" target="_blank" rel="noopener">ارسال پیشنهاد بازی ↗</a><div><span class="handle">@amirtbpedit</span></div></div></section>
+</main>
+
+<section class="app-page" id="gameDetailPage" aria-live="polite">
+  <div class="page-shell">
+    <div class="page-topline"><button class="back-home" data-go-home>← بازگشت به آرشیو بازی‌ها</button><span class="page-chip">JABARFAR GAME ARCHIVE / GAME PROFILE</span></div>
+    <div id="gameDetailContent"></div>
+  </div>
+</section>
+<section class="app-page" id="timerPage">
+  <div class="page-shell">
+    <div class="page-topline"><button class="back-home" data-go-home>← بازگشت به سایت</button><span class="page-kicker">SPECIAL TOOL / 01</span></div>
+    <div class="page-kicker">THE NEON COUNTDOWN</div><h1 class="page-title"><span style="color:var(--cyan);text-shadow:0 0 25px #37f5e477">تایمر</span> اختصاصی دورهمی</h1>
+    <p class="page-lead">زمان هر مرحله را تنظیم کن، شمارش معکوس را شروع کن و با پایان زمان، هشدار پایان مرحله را دریافت کن. تایمر حتی اگر تب برای لحظه‌ای کند شود، زمان باقی‌مانده را بر اساس ساعت واقعی محاسبه می‌کند.</p>
+    <div class="timer-layout">
+      <div class="neon-panel">
+        <div class="timer-display"><div><div class="timer-digits" id="timerDigits">01:00</div><div class="timer-state" id="timerState">آماده شروع</div></div></div>
+        <div class="timer-controls">
+          <button class="btn" id="timerStart">▶ شروع</button><button class="btn ghost" id="timerPause">Ⅱ توقف</button><button class="btn ghost" id="timerReset">↺ بازنشانی</button>
+        </div>
+      </div>
+      <div class="neon-panel">
+        <div class="page-kicker">SET YOUR TIME</div><h2 style="font-size:23px;margin:10px 0">تنظیم زمان</h2>
+        <div class="timer-settings"><div><label for="timerMinutes">دقیقه</label><input id="timerMinutes" type="number" min="0" max="180" value="1"></div><div><label for="timerSeconds">ثانیه</label><input id="timerSeconds" type="number" min="0" max="59" value="0"></div></div>
+        <button class="btn ghost" id="timerApply" style="width:100%;margin-top:13px">اعمال زمان انتخابی</button>
+        <div class="page-kicker" style="margin-top:27px">QUICK PRESETS</div><div class="timer-presets"><button data-seconds="7">۷ ثانیه</button><button data-seconds="15">۱۵ ثانیه</button><button data-seconds="20">۲۰ ثانیه</button><button data-seconds="30">۳۰ ثانیه</button><button data-seconds="60">۱ دقیقه</button><button data-seconds="300">۵ دقیقه</button></div>
+        <p class="app-footer-note">برای بازی‌های زمان‌دار، می‌توانی از زمان‌های آماده استفاده کنی یا زمان دلخواهت را وارد کنی. با پایان شمارش، صدای هشدار کوتاهی پخش می‌شود؛ صدای مرورگر ممکن است به تعامل اولیه نیاز داشته باشد.</p>
+      </div>
+    </div>
+  </div>
+</section>
+<section class="app-page" id="wheelPage">
+  <div class="page-shell">
+    <div class="page-topline"><button class="back-home" data-go-home>← بازگشت به سایت</button><span class="page-kicker">SPECIAL TOOL / 02</span></div>
+    <div class="page-kicker">THE GAME DECIDER</div><h1 class="page-title">گردونه <span style="color:var(--pink);text-shadow:0 0 25px #ff3e9d77">انتخاب بازی</span></h1>
+    <p class="page-lead">وقتی بین چند بازی مرددی، گردونه تصمیم می‌گیرد! هر خانه یک بازی از آرشیو است و پس از چرخش کامل، نتیجه دقیقاً از همان بخشی که نشانگر روی آن می‌ایستد اعلام می‌شود.</p>
+    <div class="wheel-layout">
+      <div class="neon-panel wheel-stage"><div class="wheel-pointer"></div><div class="wheel-disc" id="wheelDisc"><canvas id="wheelCanvas" width="900" height="900"></canvas></div><div class="wheel-hub">✦</div></div>
+      <div class="neon-panel">
+        <div class="page-kicker">SPIN / RANDOM PICK</div><h2 style="font-size:23px;margin:10px 0">بذار شانس انتخاب کنه!</h2><p style="font-size:11px;color:#b8c2d4;line-height:2.3">گردونه شامل تمام بازی‌های آرشیو است. با هر بار چرخش، یک انتخاب تصادفی تازه انجام می‌شود.</p>
+        <button class="btn wheel-action" id="spinWheel">✦ چرخاندن گردونه</button>
+        <div class="wheel-result" aria-live="polite"><small>بازی انتخاب‌شده</small><strong id="wheelResult">منتظر چرخش...</strong></div>
+        <div class="page-kicker" style="margin-top:22px">GAMES ON THE WHEEL</div><div class="wheel-list" id="wheelList"></div>
+        <p class="app-footer-note">برای منصفانه بودن انتخاب، نتیجه با یک انتخاب تصادفی از فهرست بازی‌ها تعیین می‌شود و زاویه توقف گردونه دقیقاً با همان نتیجه هماهنگ است.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap"><span>© 2026 <b>گروه گیم خانواده جبارفر</b> — JABARFAR FAMILY GAME GROUP</span><span>طراحی و اجرا: <b>امیر حسین جبارفر</b></span></footer>
+<div class="modal" id="gameModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle"><div class="modal-box"><button class="modal-close" id="modalClose" aria-label="بستن">×</button><div class="modal-meta">GAME PROFILE / JABARFAR</div><h3 id="modalTitle">عنوان بازی</h3><p id="modalDesc"></p><div class="modal-meta">GAME GROUP COLLECTION</div></div></div>
+<script>
+
+/* سیستم صفحات مستقل، پروفایل بازی‌ها، تایمر و گردونه */
+const gameProfiles = {
+'جوکر':{
+ icon:'♛',accent:'#37f5e4',tag:'IMPROVISATION / CHALLENGE',
+ intro:'جوکر یک بازی رقابتی و بداهه‌محور است؛ بازیکنان در چند مرحله تلاش می‌کنند با اجرای خلاقانه چالش‌ها، حفظ تمرکز و واکنش مناسب امتیاز بگیرند. نسخه‌های مختلف جوکر ممکن است کارت‌ها و قوانین متفاوتی داشته باشند؛ پیش از شروع، نسخه مورد توافق گروه را مشخص کنید.',
+ purpose:'هدف اصلی، انجام موفق چالش‌ها و جمع‌آوری امتیاز بیشتر در پایان دورهاست. بازیکن باید هم به قوانین توجه کند و هم در موقعیت‌های پیش‌بینی‌نشده خلاق باشد.',
+ setup:['یک گرداننده انتخاب کنید تا کارت‌ها، چالش‌ها و امتیازها را مدیریت کند.','تعداد دورها و شیوه امتیازدهی را پیش از شروع مشخص کنید.','چالش‌ها را متناسب با سن، فضای جمع و امکانات انتخاب کنید.','برای همه بازیکنان فرصت برابر و زمان یکسان در نظر بگیرید.'],
+ steps:['گرداننده چالش یا کارت مرحله را اعلام می‌کند.','بازیکن یا گروه طبق دستور، چالش را انجام می‌دهد.','گرداننده نتیجه را با معیار از پیش تعیین‌شده ارزیابی می‌کند.','امتیازها ثبت می‌شوند و مرحله بعد آغاز می‌شود.','در پایان، امتیازها جمع و برنده اعلام می‌شود.'],
+ tips:['معیار موفقیت هر چالش باید روشن و یکسان باشد.','چالش‌ها را کوتاه و متنوع نگه دارید تا ریتم بازی حفظ شود.','بازیکنان می‌توانند یک چالش نامناسب را بدون فشار رد کنند.'],
+ faq:[['جوکر برای چند نفر مناسب است؟','برای جمع‌های کوچک و متوسط مناسب است؛ تعداد دقیق به نسخه و تعداد چالش‌ها بستگی دارد.'],['آیا گرداننده هم بازی می‌کند؟','بهتر است یک نفر مسئول اجرای مراحل و ثبت امتیاز باشد؛ در جمع کوچک می‌تواند نوبتی باشد.'],['چطور برنده مشخص می‌شود؟','با جمع امتیازهایی که طبق معیارهای از پیش اعلام‌شده در طول بازی ثبت شده‌اند.']]
+},
+'مافیا':{
+ icon:'◈',accent:'#ff3e9d',tag:'HIDDEN ROLES / DEDUCTION',
+ intro:'مافیا یک بازی گروهی نقش مخفی، گفت‌وگو و استدلال است. بازیکنان به دو جبهه اصلی شهروندان و مافیا تقسیم می‌شوند و هر گروه با تحلیل اطلاعات و تصمیم‌گیری جمعی برای رسیدن به هدف خود تلاش می‌کند.',
+ purpose:'شهروندان باید هویت اعضای مافیا را با گفت‌وگو، تحلیل و رأی‌گیری شناسایی کنند. مافیا تلاش می‌کند هویت خود را پنهان نگه دارد و در روند بازی برتری پیدا کند.',
+ setup:['یک گرداننده بی‌طرف انتخاب کنید؛ او بازی را اداره می‌کند و نقش‌ها را می‌داند.','تعداد بازیکنان و ترکیب نقش‌ها را متناسب با سناریو تعیین کنید.','نقش‌ها را محرمانه و بدون نشان دادن به دیگران توزیع کنید.','قوانین شب، روز، صحبت، رأی‌گیری و شرایط پیروزی را توضیح دهید.'],
+ steps:['گرداننده بازی را با فاز شب آغاز می‌کند و نقش‌ها طبق سناریو عمل می‌کنند.','در فاز روز، گرداننده نتیجه قابل اعلام را بیان می‌کند.','بازیکنان درباره اطلاعات و رفتارهای دور قبل گفت‌وگو می‌کنند.','پس از بحث، رأی‌گیری طبق قانون سناریو انجام می‌شود.','بازی تا تحقق شرط پیروزی یکی از گروه‌ها ادامه پیدا می‌کند.'],
+ tips:['زمان صحبت همه بازیکنان را تا حد ممکن برابر نگه دارید.','گرداننده نباید با لحن یا واکنش خود اطلاعاتی لو بدهد.','سناریو و نقش‌ها را پیش از تقسیم نقش‌ها شفاف اعلام کنید.'],
+ faq:[['گرداننده می‌تواند برنده شود؟','گرداننده مدیر بازی است و معمولاً عضو هیچ‌یک از تیم‌ها محسوب نمی‌شود.'],['اگر بازیکنی قانون را نداند چه کنیم؟','پیش از شروع، یک دور نمونه و توضیح کوتاه درباره ترتیب شب و روز اجرا کنید.'],['چه زمانی بازی تمام می‌شود؟','وقتی یکی از شرایط پیروزی شهروندان یا مافیا طبق سناریوی انتخابی برقرار شود.']]
+},
+'جاسوس':{
+ icon:'⌖',accent:'#ad83ff',tag:'SECRET LOCATION / BLUFF',
+ intro:'در بازی جاسوس، بیشتر بازیکنان یک مکان یا موضوع مشترک را می‌دانند، اما یک یا چند نفر نقش جاسوس دارند و از موضوع خبر ندارند. پرسش و پاسخ هوشمندانه باید به شناسایی جاسوس کمک کند، در حالی که جاسوس تلاش می‌کند از پاسخ‌ها موضوع را حدس بزند.',
+ purpose:'بازیکنان آگاه باید جاسوس را پیدا کنند، بدون اینکه موضوع را خیلی مستقیم فاش کنند. جاسوس باید با شنیدن گفت‌وگوها سرنخ جمع کند و هویت موضوع را تشخیص دهد.',
+ setup:['یک مکان یا موضوع از فهرست انتخاب کنید.','موضوع را محرمانه به همه بازیکنان به‌جز جاسوس نشان دهید.','نقش جاسوس را به‌صورت تصادفی و خصوصی تعیین کنید.','زمان هر دور و روش رأی‌گیری را مشخص کنید.'],
+ steps:['یک بازیکن از نفر دیگر پرسشی مرتبط اما نه بیش از حد واضح می‌پرسد.','بازیکن پاسخ می‌دهد و سپس نوبت پرسش به نفر بعد می‌رسد.','همه تلاش می‌کنند از پاسخ‌ها و نوع پرسش‌ها سرنخ پیدا کنند.','در زمان تعیین‌شده، گروه درباره هویت جاسوس رأی می‌دهد.','در صورت حدس درست، گروه برنده می‌شود؛ در غیر این صورت فرصت حدس نهایی طبق قانون داده می‌شود.'],
+ tips:['پرسش‌ها نه خیلی عمومی باشند و نه پاسخ مستقیم موضوع را لو بدهند.','برای جلوگیری از طولانی شدن، زمان دور را محدود کنید.','پیش از بازی مشخص کنید جاسوس چند فرصت برای حدس موضوع دارد.'],
+ faq:[['آیا جاسوس موضوع را می‌داند؟','خیر؛ در شروع دور فقط می‌داند که جاسوس است و باید از گفت‌وگوها موضوع را کشف کند.'],['چند جاسوس می‌توان داشت؟','برای جمع کوچک یک جاسوس ساده‌تر است؛ تعداد بیشتر باید با افزایش بازیکنان و توافق گروه تنظیم شود.'],['آیا می‌توان سؤال تکراری پرسید؟','بهتر است گرداننده پرسش‌های تکراری را محدود کند تا بازی متنوع و منصفانه بماند.']]
+},
+'خر در چمن':{
+ icon:'♞',accent:'#d6ff36',tag:'WORDPLAY / TEAM FUN',
+ intro:'خر در چمن یک بازی کلامی گروهی است که بر پایه سرنخ دادن، دقت به واژه‌ها و هماهنگی شکل می‌گیرد. گروه باید با توجه به نسخه‌ای که انتخاب کرده‌اید، پاسخ یا عبارت موردنظر را پیدا کند و مراقب محدودیت‌های کلامی باشد.',
+ purpose:'هدف، رسیدن به پاسخ درست با استفاده از سرنخ‌های مجاز و همکاری یا رقابت میان بازیکنان است. قوانین دقیق این بازی در جمع‌های مختلف ممکن است متفاوت باشد؛ نسخه واحد را قبل از شروع مشخص کنید.',
+ setup:['بازیکنان را به دو گروه یا یک جمع نوبتی تقسیم کنید.','فهرست واژه‌ها یا عبارت‌های بازی را آماده کنید.','محدودیت‌های سرنخ، زمان هر نوبت و امتیاز پاسخ را تعیین کنید.','یک گرداننده برای خواندن کارت‌ها و ثبت امتیاز انتخاب کنید.'],
+ steps:['گرداننده واژه یا عبارت هدف را به فرد راهنما نشان می‌دهد.','راهنما طبق قوانین نسخه انتخابی، سرنخ می‌دهد.','هم‌تیمی‌ها در زمان تعیین‌شده پاسخ را حدس می‌زنند.','پاسخ درست امتیاز می‌گیرد و نوبت به گروه بعد می‌رسد.','پس از تعداد دور مشخص، امتیازها مقایسه می‌شوند.'],
+ tips:['پیش از بازی درباره شیوه دقیق سرنخ دادن توافق کنید.','واژه‌ها را از ساده به دشوار مرتب کنید.','زمان کافی برای توضیح قوانین در نظر بگیرید تا اختلاف پیش نیاید.'],
+ faq:[['قوانین خر در چمن در همه جمع‌ها یکسان است؟','ممکن است نسخه‌های محلی متفاوتی وجود داشته باشد؛ بهتر است قانون مورد استفاده گروه در ابتدای بازی نوشته و اعلام شود.'],['بازی تیمی است یا انفرادی؟','هر دو شیوه قابل اجراست؛ تیمی بودن معمولاً مشارکت و هیجان بیشتری ایجاد می‌کند.'],['امتیازدهی چگونه باشد؟','برای هر پاسخ درست یک امتیاز پایه تعیین کنید و اگر خواستید برای پاسخ سریع امتیاز اضافه در نظر بگیرید.']]
+},
+'۷ ثانیه‌ای':{
+ icon:'⌁',accent:'#ffad55',tag:'SPEED / QUICK THINKING',
+ intro:'۷ ثانیه‌ای یک بازی سرعت فکر و پاسخ‌گویی است. بازیکن باید در زمان بسیار کوتاه به یک درخواست پاسخ دهد؛ موضوع‌ها می‌توانند از نام بردن چند مورد تا پیدا کردن نمونه‌های مرتبط با یک دسته باشند.',
+ purpose:'هدف، پاسخ سریع و درست در زمان محدود است. این بازی برای شروع دورهمی یا ایجاد وقفه‌های کوتاه و پرانرژی میان بازی‌های طولانی مناسب است.',
+ setup:['یک گرداننده و فهرستی از پرسش‌های کوتاه آماده کنید.','تایمر را روی ۷ ثانیه تنظیم کنید.','مشخص کنید پاسخ‌ها باید چند مورد داشته باشند و تکراری پذیرفته می‌شوند یا نه.','ترتیب نوبت‌ها و امتیاز پاسخ موفق را تعیین کنید.'],
+ steps:['گرداننده یک درخواست روشن و کوتاه می‌خواند.','با شروع تایمر، بازیکن پاسخ دادن را آغاز می‌کند.','پاسخ باید پیش از پایان زمان کامل شود.','گرداننده بر اساس معیار توافق‌شده پاسخ را بررسی می‌کند.','نوبت به نفر بعد می‌رسد و امتیازها ثبت می‌شوند.'],
+ tips:['پرسش‌ها باید قابل فهم و بدون ابهام باشند.','برای همه بازیکنان زمان یکسان استفاده کنید.','در جمع‌های مختلف، سختی پرسش‌ها را متناسب کنید.'],
+ faq:[['چرا دقیقاً ۷ ثانیه؟','زمان کوتاه، فشار سرگرم‌کننده‌ای برای فکر کردن سریع ایجاد می‌کند؛ گروه می‌تواند زمان دیگری هم توافق کند.'],['اگر پاسخ نزدیک به درست باشد چه می‌شود؟','معیار پذیرش پاسخ را پیش از شروع تعیین کنید تا گرداننده سلیقه‌ای تصمیم نگیرد.'],['با چند نفر می‌شود بازی کرد؟','از دو نفر به بالا قابل اجراست و در جمع‌های بزرگ بهتر است نوبت‌ها زمان‌بندی شوند.']]
+},
+'بمب':{
+ icon:'✹',accent:'#ff3e9d',tag:'PASS / THINK / QUICK',
+ intro:'بمب یک بازی سرعتی و نوبتی است. یک موضوع یا دسته کلمه اعلام می‌شود و بازیکنان باید به‌سرعت پاسخ مرتبط بدهند و نوبت را به نفر بعد منتقل کنند. زمان محدود، هیجان و تمرکز بازی را بالا می‌برد.',
+ purpose:'هدف این است که بازیکن در نوبت خود پاسخ معتبر و تازه‌ای ارائه دهد. نسخه‌های مختلف ممکن است از تایمر یا وسیله نمادین برای مشخص کردن پایان نوبت استفاده کنند.',
+ setup:['موضوع هر دور را مشخص کنید؛ مانند خوراکی، شهر یا حیوان.','ترتیب نشستن و جهت حرکت نوبت‌ها را تعیین کنید.','زمان پاسخ و قوانین پاسخ تکراری را اعلام کنید.','از تایمر یا شمارشگر استفاده کنید؛ هیچ وسیله خطرناکی لازم نیست.'],
+ steps:['گرداننده موضوع دور را اعلام می‌کند.','بازیکن اول یک پاسخ مرتبط می‌گوید و نوبت را منتقل می‌کند.','هر بازیکن باید پاسخ تازه و معتبر بدهد.','اگر زمان تمام شود یا پاسخ طبق قانون پذیرفته نشود، امتیاز یا جریمه توافق‌شده اعمال می‌شود.','پس از چند دور، نتیجه نهایی مشخص می‌شود.'],
+ tips:['از موضوع‌های ساده شروع کنید و بعد دشواری را بالا ببرید.','پاسخ تکراری را با معیار یکسان مدیریت کنید.','برای حفظ ریتم، زمان هر نوبت را از قبل مشخص کنید.'],
+ faq:[['آیا بازی به وسیله خاصی نیاز دارد؟','خیر؛ تایمر ساده یا شمارش معکوس گرداننده کافی است.'],['پاسخ تکراری پذیرفته می‌شود؟','پیشنهاد می‌شود هر پاسخ در همان دور فقط یک‌بار پذیرفته شود.'],['چه کسی برنده می‌شود؟','طبق امتیازدهی انتخابی گروه؛ می‌توانید امتیاز پاسخ درست یا باقی ماندن در دور را ثبت کنید.']]
+},
+'پانتومیم':{
+ icon:'✧',accent:'#4d91ff',tag:'ACT / GUESS / TEAM',
+ intro:'پانتومیم یک بازی نمایشی و تیمی است. بازیکن بدون صحبت کردن و با استفاده از حرکت، حالت چهره و اشاره تلاش می‌کند واژه یا عبارت را به هم‌تیمی‌های خود منتقل کند.',
+ purpose:'هدف، حدس زدن عبارت در زمان محدود است. مهارت اجرا، همکاری تیمی و برداشت درست از حرکت‌ها در نتیجه بازی نقش دارند.',
+ setup:['بازیکنان را به دو یا چند تیم تقسیم کنید.','کارت‌های واژه یا عبارت را آماده کنید.','زمان هر اجرا و قوانین اشاره یا استفاده از صدا را مشخص کنید.','یک نفر را برای زمان‌گیری و ثبت امتیاز تعیین کنید.'],
+ steps:['یک بازیکن از تیم، کارت را بدون نشان دادن به دیگران می‌خواند.','تایمر شروع می‌شود و بازیکن فقط با حرکت اجرا می‌کند.','اعضای تیم پاسخ‌های خود را اعلام می‌کنند.','با حدس درست، امتیاز ثبت می‌شود؛ در غیر این صورت نوبت تمام می‌شود.','تیم‌ها به نوبت اجرا می‌کنند تا تعداد دورها کامل شود.'],
+ tips:['موضوع‌ها را متناسب با سن و آشنایی اعضای جمع انتخاب کنید.','قوانین استفاده از اشاره به حروف یا تعداد کلمات را از قبل تعیین کنید.','به همه اعضای تیم فرصت اجرا بدهید.'],
+ faq:[['آیا حرف زدن مجاز است؟','در قانون رایج پانتومیم، صحبت کردن و تولید صدای راهنما مجاز نیست؛ جزئیات را قبل از بازی تعیین کنید.'],['چند تیم لازم است؟','دو تیم ساده‌ترین حالت است؛ در جمع‌های بزرگ‌تر می‌توان تیم‌های بیشتری داشت.'],['اگر تیم پاسخ را حدس نزد چه می‌شود؟','زمان تمام می‌شود و نوبت به تیم بعد می‌رسد؛ می‌توانید کارت را بدون امتیاز کنار بگذارید.']]
+},
+'اسم فامیل سرعتی':{
+ icon:'⌗',accent:'#37f5e4',tag:'WORD / CATEGORY / SPEED',
+ intro:'اسم‌فامیل سرعتی نسخه‌ای پرتحرک از بازی واژه‌هاست. بازیکنان باید برای دسته‌های مشخص، واژه‌هایی با حرف تعیین‌شده پیدا کنند؛ اما زمان کوتاه‌تر است و تصمیم‌گیری سریع اهمیت زیادی دارد.',
+ purpose:'هدف، نوشتن یا گفتن پاسخ‌های درست، متنوع و غیرتکراری در دسته‌های تعیین‌شده است. می‌توان بازی را انفرادی یا تیمی اجرا کرد.',
+ setup:['دسته‌ها را مشخص کنید؛ مانند اسم، فامیل، شهر، غذا یا حیوان.','حرف هر دور را با قرعه یا انتخاب گرداننده تعیین کنید.','زمان کوتاه و شیوه ثبت پاسخ‌ها را اعلام کنید.','قانون پاسخ‌های تکراری و امتیاز پاسخ خاص را مشخص کنید.'],
+ steps:['گرداننده حرف دور را اعلام می‌کند.','تایمر شروع می‌شود و بازیکنان پاسخ‌های خود را می‌نویسند.','با پایان زمان، پاسخ‌ها بررسی می‌شوند.','پاسخ درست امتیاز می‌گیرد و پاسخ تکراری طبق قانون امتیاز متفاوت دارد.','حرف جدید انتخاب می‌شود و دور بعد آغاز می‌شود.'],
+ tips:['دسته‌ها را پیش از شروع برای همه قابل مشاهده کنید.','برای سرعت بیشتر از تعداد دسته کمتر شروع کنید.','پاسخ‌های قابل قبول را با معیار یکسان بررسی کنید.'],
+ faq:[['می‌توان شفاهی بازی کرد؟','بله؛ در حالت شفاهی هر نفر به نوبت پاسخ می‌دهد و تایمر کوتاه‌تر می‌شود.'],['پاسخ تکراری چه امتیازی دارد؟','می‌توانید برای پاسخ منحصربه‌فرد امتیاز بیشتر و برای پاسخ تکراری امتیاز کمتر در نظر بگیرید.'],['چطور حرف انتخاب شود؟','با قرعه، گردونه حروف یا انتخاب گرداننده؛ بهتر است از تکرار زودهنگام جلوگیری شود.']]
+},
+'حدس شخصیت':{
+ icon:'◉',accent:'#ad83ff',tag:'IDENTITY / CLUES',
+ intro:'در حدس شخصیت، یک شخصیت شناخته‌شده در ذهن گرداننده یا روی کارت قرار دارد و بازیکن با پرسیدن سؤال‌های محدود یا دریافت سرنخ‌ها باید هویت آن را پیدا کند.',
+ purpose:'هدف، کشف شخصیت با کمترین تعداد پرسش یا در زمان محدود است. می‌توانید شخصیت‌ها را از فیلم، کتاب، ورزش، تاریخ یا شخصیت‌های خیالی انتخاب کنید.',
+ setup:['دسته موضوعی شخصیت‌ها را مشخص کنید.','نام شخصیت‌ها را روی کارت بنویسید یا در ذهن گرداننده نگه دارید.','تعداد پرسش‌ها یا زمان حدس را تعیین کنید.','مشخص کنید پاسخ پرسش‌ها فقط بله/خیر است یا سرنخ آزاد هم مجاز است.'],
+ steps:['گرداننده یک شخصیت را انتخاب می‌کند.','بازیکن پرسش‌های مجاز خود را مطرح می‌کند.','گرداننده مطابق قانون پاسخ می‌دهد یا سرنخ می‌دهد.','بازیکن در زمان تعیین‌شده حدس نهایی را اعلام می‌کند.','با پاسخ درست امتیاز ثبت می‌شود و شخصیت بعدی انتخاب می‌شود.'],
+ tips:['شخصیت‌ها را متناسب با شناخت مشترک جمع انتخاب کنید.','پرسش‌های مبهم را محدود کنید.','سطح دشواری کارت‌ها را متنوع نگه دارید.'],
+ faq:[['چه شخصیت‌هایی مناسب‌اند؟','شخصیت‌های شناخته‌شده برای اعضای جمع؛ می‌توانید دسته را محدود کنید تا بازی منصفانه باشد.'],['می‌شود سؤال بله یا خیر پرسید؟','بله، این یکی از شیوه‌های رایج اجراست و باعث می‌شود سرنخ‌ها مرحله‌ای باشند.'],['بازی تیمی هم می‌شود؟','بله؛ اعضای هر تیم می‌توانند با مشورت، پرسش بعدی را انتخاب کنند.']]
+},
+'کلمه ممنوعه':{
+ icon:'⊘',accent:'#ffad55',tag:'DESCRIBE / AVOID WORD',
+ intro:'در کلمه ممنوعه، بازیکن باید یک واژه هدف را برای هم‌تیمی‌های خود توضیح دهد، اما اجازه استفاده از چند واژه مشخص و ممنوع را ندارد. این محدودیت باعث می‌شود توضیح دادن خلاقانه‌تر شود.',
+ purpose:'هدف، رساندن مفهوم واژه هدف بدون گفتن واژه‌های ممنوع در زمان محدود است. هم‌تیمی‌ها باید عبارت را حدس بزنند.',
+ setup:['کارت‌هایی با یک واژه هدف و چند واژه ممنوع آماده کنید.','تیم‌ها و زمان هر نوبت را مشخص کنید.','قانون رد کردن کارت و جریمه گفتن واژه ممنوع را تعیین کنید.','یک داور برای بررسی و ثبت امتیاز در نظر بگیرید.'],
+ steps:['بازیکن کارت را می‌خواند و واژه هدف را برای تیم توضیح می‌دهد.','واژه‌های ممنوع نباید در توضیح استفاده شوند.','هم‌تیمی‌ها حدس می‌زنند و با پاسخ درست امتیاز می‌گیرند.','اگر واژه ممنوع گفته شود، طبق قانون کارت از دست می‌رود یا امتیاز کم می‌شود.','پس از پایان زمان، نوبت به تیم بعد می‌رسد.'],
+ tips:['واژه‌های ممنوع باید واقعاً راهنمای مستقیم باشند.','داور باید واژه‌های ممنوع را واضح ببیند.','کارت‌ها را از نظر دشواری متعادل کنید.'],
+ faq:[['اشاره یا اجرای نمایشی مجاز است؟','این موضوع به نسخه انتخابی بستگی دارد؛ برای نسخه کلامی بهتر است فقط توضیح گفتاری مجاز باشد.'],['می‌توان کارت را رد کرد؟','بله، اگر از ابتدا تعداد کارت‌های قابل رد کردن و جریمه آن را مشخص کنید.'],['چه کسی داوری می‌کند؟','یک گرداننده یا عضو بی‌طرف که کارت و واژه‌های ممنوع را می‌بیند.']]
+},
+'حقیقت یا چالش':{
+ icon:'◇',accent:'#ff3e9d',tag:'CHOICE / GROUP QUESTIONS',
+ intro:'حقیقت یا چالش یک بازی نوبتی برای گفت‌وگو و انجام مأموریت‌های ساده و بی‌خطر است. بازیکن بین پاسخ دادن به یک پرسش مناسب یا انجام یک چالش سرگرم‌کننده و امن انتخاب می‌کند.',
+ purpose:'هدف، ایجاد تعامل و شناخت بیشتر اعضای جمع در فضایی محترمانه است. هیچ‌کس نباید برای پاسخ دادن یا انجام چالش تحت فشار قرار بگیرد.',
+ setup:['یک گرداننده یا نوبت‌گردان انتخاب کنید.','پرسش‌ها و چالش‌های محترمانه و متناسب با جمع آماده کنید.','قانون رد کردن هر مورد بدون توضیح را اعلام کنید.','از موضوعات خصوصی، تحقیرآمیز یا خطرناک دوری کنید.'],
+ steps:['نوبت به یک بازیکن می‌رسد.','بازیکن حقیقت یا چالش را انتخاب می‌کند.','گرداننده یک مورد مناسب از دسته انتخاب‌شده می‌خواند.','بازیکن می‌تواند آن را انجام دهد یا بدون فشار رد کند.','نوبت به نفر بعد منتقل می‌شود.'],
+ tips:['همه چالش‌ها باید امن، داوطلبانه و محترمانه باشند.','برای رد کردن یک سؤال یا چالش هیچ جریمه‌ای تعیین نکنید.','از ضبط یا انتشار پاسخ‌ها بدون رضایت افراد خودداری کنید.'],
+ faq:[['آیا رد کردن چالش مجاز است؟','بله؛ رضایت و راحتی بازیکنان از هر قانون بازی مهم‌تر است و هرکس می‌تواند بدون توضیح رد کند.'],['چه نوع چالش‌هایی مناسب‌اند؟','چالش‌های ساده و بی‌خطر مثل گفتن یک جمله با لحن خاص، تعریف خاطره بامزه یا اجرای یک حرکت نمایشی ساده.'],['آیا سؤال شخصی اجباری است؟','خیر؛ پرسش‌ها باید محترمانه باشند و هیچ‌کس مجبور به افشای اطلاعات خصوصی نیست.']]
+},
+'کی بیشتر احتمال داره':{
+ icon:'✧',accent:'#4d91ff',tag:'VOTING / GROUP FUN',
+ intro:'در بازی «کی بیشتر احتمال داره»، یک پرسش درباره رفتارهای روزمره یا موقعیت‌های بامزه مطرح می‌شود و اعضای جمع به‌صورت هم‌زمان یا نوبتی به فردی رأی می‌دهند که فکر می‌کنند بیشترین تطابق را دارد.',
+ purpose:'هدف، ایجاد گفت‌وگوی دوستانه و شناخت نگاه اعضای جمع به یکدیگر است. پرسش‌ها باید مثبت یا خنثی باشند و به تمسخر یا ناراحت کردن کسی منجر نشوند.',
+ setup:['پرسش‌های مناسب و دوستانه آماده کنید.','روش رأی‌گیری را تعیین کنید؛ اشاره هم‌زمان، کارت یا رأی مخفی.','مشخص کنید بازی صرفاً تفریحی است یا امتیاز هم دارد.','قانون احترام به انتخاب و احساس افراد را اعلام کنید.'],
+ steps:['گرداننده یک پرسش را با صدای واضح می‌خواند.','همه بازیکنان فرصت کوتاهی برای فکر کردن دارند.','رأی‌ها هم‌زمان یا طبق روش انتخابی ثبت می‌شوند.','نتیجه اعلام می‌شود و در صورت تمایل افراد دلیل خود را توضیح می‌دهند.','پرسش بعدی خوانده می‌شود.'],
+ tips:['از پرسش‌های تحقیرآمیز یا حساس دوری کنید.','رأی دادن باید دوستانه باشد و نتیجه نباید وسیله تمسخر شود.','هر بازیکن می‌تواند از پاسخ دادن یا توضیح دادن صرف‌نظر کند.'],
+ faq:[['آیا یک نفر می‌تواند چند رأی بگیرد؟','بله؛ اگر روش رأی‌گیری اجازه دهد، ممکن است چند نفر یک بازیکن را انتخاب کنند.'],['امتیاز لازم است؟','نه؛ می‌توان بازی را کاملاً بدون امتیاز و فقط برای گفت‌وگو اجرا کرد.'],['اگر کسی از نتیجه ناراحت شد چه کنیم؟','پرسش را متوقف کنید، به نظر او احترام بگذارید و سراغ پرسش خنثی‌تری بروید.']]
+}
+};
+
+const allGameCards = [...document.querySelectorAll('.game[data-name]')];
+const appPages = [...document.querySelectorAll('.app-page')];
+const mainContent = document.querySelector('main#home');
+const footerContent = document.querySelector('body > footer');
+function showAppPage(pageId, hash){
+  if(mainContent) mainContent.style.display='none';
+  if(footerContent) footerContent.style.display='none';
+  appPages.forEach(p=>p.classList.toggle('active',p.id===pageId));
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(hash && location.hash!==hash) history.pushState({page:pageId},'',hash);
+}
+function showHome(){
+  appPages.forEach(p=>p.classList.remove('active'));
+  if(mainContent) mainContent.style.display='';
+  if(footerContent) footerContent.style.display='';
+  window.scrollTo({top:0,behavior:'smooth'});
+  if(location.hash==='#timer'||location.hash==='#wheel'||location.hash.startsWith('#game-')) history.pushState({page:'home'},'','#home');
+}
+document.querySelectorAll('[data-go-home]').forEach(b=>b.addEventListener('click',showHome));
+function renderGamePage(name){
+  const g=gameProfiles[name];
+  if(!g) return;
+  const card=allGameCards.find(c=>c.dataset.name===name);
+  const intro=g.intro;
+  const faq=g.faq.map((q,i)=>`<div class="faq-item"><button class="faq-q"><span>${q[0]}</span><span>＋</span></button><div class="faq-a">${q[1]}</div></div>`).join('');
+  const steps=g.steps.map((t,i)=>`<div class="detail-step"><b>${String(i+1).padStart(2,'0')}</b><span>${t}</span></div>`).join('');
+  const setup=g.setup.map(t=>`<li>${t}</li>`).join('');
+  const tips=g.tips.map(t=>`<li>${t}</li>`).join('');
+  document.getElementById('gameDetailContent').innerHTML=`
+    <div class="page-kicker">${g.tag}</div>
+    <div class="neon-panel" style="margin-top:15px;--game-accent:${g.accent}">
+      <div class="game-detail-hero"><div class="game-emblem">${g.icon}</div><div><div class="page-kicker">JABARFAR GAME COLLECTION</div><h1 class="page-title" style="margin:4px 0 5px;color:${g.accent};text-shadow:0 0 24px ${g.accent}66">${name}</h1><p class="page-lead" style="margin:0">${intro}</p></div></div>
+    </div>
+    <h2 class="detail-section-title">🎯 هدف و ایده اصلی بازی</h2><div class="info-tile"><p>${g.purpose}</p></div>
+    <h2 class="detail-section-title">⚙️ آماده‌سازی پیش از شروع</h2><div class="info-tile"><ol>${setup}</ol></div>
+    <h2 class="detail-section-title">🚀 مراحل اجرای بازی</h2><div class="detail-steps">${steps}</div>
+    <div class="page-grid"><div class="info-tile"><h3>💡 نکات مهم گرداننده</h3><ul>${tips}</ul></div><div class="info-tile"><h3>📌 پیشنهاد برای اجرای بهتر</h3><p>پیش از شروع، نسخه قوانین را برای همه یکسان توضیح دهید، زمان هر مرحله را اعلام کنید و مطمئن شوید همه بازیکنان فرصت مشارکت دارند. اگر درباره جزئیات نسخه‌های مختلف اختلافی وجود دارد، توافق جمع را مبنا قرار دهید.</p><p>برای استفاده از تایمر اختصاصی این سایت، از دکمه زیر کمک بگیرید.</p><button class="btn ghost" data-open-timer>⏱ رفتن به تایمر</button></div></div>
+    <h2 class="detail-section-title">❓ سؤالات متداول ${name}</h2><div class="faq detail-faq">${faq}</div>
+    <p class="app-footer-note">راهنمای این صفحه یک چارچوب اجرایی برای دورهمی است. اگر گروه شما نسخه مشخصی از این بازی را انجام می‌دهد، قوانین همان نسخه را پیش از شروع جایگزین یا تکمیل کنید.</p>`;
+  document.querySelectorAll('#gameDetailContent .faq-q').forEach(btn=>btn.addEventListener('click',()=>btn.parentElement.classList.toggle('open')));
+  document.querySelector('[data-open-timer]').addEventListener('click',()=>showAppPage('timerPage','#timer'));
+  showAppPage('gameDetailPage','#game-'+encodeURIComponent(name));
+}
+allGameCards.forEach(card=>{
+  const btn=card.querySelector('.details-btn');
+  if(btn) btn.addEventListener('click',e=>{e.preventDefault();renderGamePage(card.dataset.name)});
+  card.addEventListener('click',e=>{
+    if(e.target.closest('button')) return;
+    renderGamePage(card.dataset.name);
+  });
+});
+document.querySelectorAll('[data-app-page="timer"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();showAppPage('timerPage','#timer')}));
+document.querySelectorAll('[data-app-page="wheel"]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();showAppPage('wheelPage','#wheel')}));
+document.querySelectorAll('header a[href^="#"]:not([data-app-page])').forEach(a=>a.addEventListener('click',e=>{
+ if(appPages.some(p=>p.classList.contains('active'))){
+  e.preventDefault();const target=a.getAttribute('href');showHome();
+  if(target&&target!=='#home')setTimeout(()=>document.querySelector(target)?.scrollIntoView({behavior:'smooth'}),80);
+ }
+}));
+window.addEventListener('popstate',()=>{
+  if(location.hash==='#timer') showAppPage('timerPage');
+  else if(location.hash==='#wheel') showAppPage('wheelPage');
+  else if(location.hash.startsWith('#game-')) renderGamePage(decodeURIComponent(location.hash.slice(6)));
+  else showHome();
+});
+if(location.hash==='#timer') showAppPage('timerPage');
+else if(location.hash==='#wheel') showAppPage('wheelPage');
+
+/* تایمر دقیق بر پایه زمان پایان */
+let timerTotal=60, timerRemaining=60, timerDeadline=0, timerInterval=null, timerRunning=false;
+const timerDigits=document.getElementById('timerDigits'),timerState=document.getElementById('timerState');
+function formatTimer(sec){sec=Math.max(0,Math.ceil(sec));return String(Math.floor(sec/60)).padStart(2,'0')+':'+String(sec%60).padStart(2,'0')}
+function paintTimer(){timerDigits.textContent=formatTimer(timerRemaining);timerDigits.style.color=timerRemaining<=10?'#ff3e9d':'var(--cyan)';timerDigits.style.textShadow=timerRemaining<=10?'0 0 10px #fff,0 0 30px #ff3e9d,0 0 65px #ff3e9d77':'0 0 10px #fff,0 0 25px var(--cyan),0 0 65px #37f5e477'}
+function readTimerInputs(){const m=Number(document.getElementById('timerMinutes').value),s=Number(document.getElementById('timerSeconds').value);if(!Number.isInteger(m)||!Number.isInteger(s)||m<0||m>180||s<0||s>59||m*60+s<1){timerState.textContent='زمان معتبر بین ۱ ثانیه تا ۱۸۰ دقیقه وارد کنید.';return null}return m*60+s}
+function stopTimerInterval(){if(timerInterval){clearInterval(timerInterval);timerInterval=null}}
+function timerBeep(){try{const C=window.AudioContext||window.webkitAudioContext;if(!C)return;const ctx=new C();[0,.22,.44].forEach((delay,i)=>{const osc=ctx.createOscillator(),gain=ctx.createGain();osc.frequency.value=i===1?880:660;gain.gain.setValueAtTime(.0001,ctx.currentTime+delay);gain.gain.exponentialRampToValueAtTime(.18,ctx.currentTime+delay+.02);gain.gain.exponentialRampToValueAtTime(.0001,ctx.currentTime+delay+.2);osc.connect(gain);gain.connect(ctx.destination);osc.start(ctx.currentTime+delay);osc.stop(ctx.currentTime+delay+.22)});setTimeout(()=>ctx.close(),1200)}catch(e){}}
+function tickTimer(){timerRemaining=Math.max(0,(timerDeadline-Date.now())/1000);paintTimer();if(timerRemaining<=0){stopTimerInterval();timerRunning=false;timerRemaining=0;paintTimer();timerState.textContent='⏰ زمان به پایان رسید!';timerBeep()}}
+document.getElementById('timerStart').addEventListener('click',()=>{if(timerRunning)return;if(timerRemaining<=0)timerRemaining=timerTotal;timerDeadline=Date.now()+timerRemaining*1000;timerRunning=true;timerState.textContent='در حال شمارش معکوس...';stopTimerInterval();timerInterval=setInterval(tickTimer,100);tickTimer()});
+document.getElementById('timerPause').addEventListener('click',()=>{if(!timerRunning)return;timerRemaining=Math.max(0,(timerDeadline-Date.now())/1000);timerRunning=false;stopTimerInterval();paintTimer();timerState.textContent='تایمر متوقف شد'});
+document.getElementById('timerReset').addEventListener('click',()=>{timerRunning=false;stopTimerInterval();timerRemaining=timerTotal;paintTimer();timerState.textContent='آماده شروع'});
+document.getElementById('timerApply').addEventListener('click',()=>{const value=readTimerInputs();if(value===null)return;timerRunning=false;stopTimerInterval();timerTotal=value;timerRemaining=value;paintTimer();timerState.textContent='زمان جدید تنظیم شد'});
+document.querySelectorAll('[data-seconds]').forEach(b=>b.addEventListener('click',()=>{const value=Number(b.dataset.seconds);timerRunning=false;stopTimerInterval();timerTotal=value;timerRemaining=value;document.getElementById('timerMinutes').value=Math.floor(value/60);document.getElementById('timerSeconds').value=value%60;paintTimer();timerState.textContent='زمان آماده است'}));
+paintTimer();
+
+/* گردونه گرافیکی؛ نتیجه تصادفی و زاویه توقف هماهنگ */
+const wheelNames=allGameCards.map(c=>c.dataset.name);
+const wheelCanvas=document.getElementById('wheelCanvas'),wheelCtx=wheelCanvas.getContext('2d'),wheelDisc=document.getElementById('wheelDisc');
+const wheelColors=['#13b9b1','#c72f7c','#7652c7','#9cbf1e','#c77a2d','#2866bb','#1e8dbe','#a13eac','#4b9a62','#bb4c4c','#5278b8','#b48a2e'];
+function drawWheel(){
+ const n=wheelNames.length,cx=450,cy=450,r=438,step=Math.PI*2/n;
+ wheelCtx.clearRect(0,0,900,900);
+ wheelNames.forEach((name,i)=>{
+  const start=-Math.PI/2+i*step,end=start+step;
+  wheelCtx.beginPath();wheelCtx.moveTo(cx,cy);wheelCtx.arc(cx,cy,r,start,end);wheelCtx.closePath();wheelCtx.fillStyle=wheelColors[i%wheelColors.length];wheelCtx.fill();
+  wheelCtx.strokeStyle='#ffffffaa';wheelCtx.lineWidth=5;wheelCtx.stroke();
+  wheelCtx.save();wheelCtx.translate(cx,cy);wheelCtx.rotate(start+step/2);wheelCtx.textAlign='right';wheelCtx.fillStyle='#fff';wheelCtx.font='bold 31px Estedad, sans-serif';wheelCtx.shadowColor='#000';wheelCtx.shadowBlur=7;wheelCtx.fillText(name, r-34, 10, 250);wheelCtx.restore();
+ });
+ wheelCtx.beginPath();wheelCtx.arc(cx,cy,r,0,Math.PI*2);wheelCtx.strokeStyle='#ffffff';wheelCtx.lineWidth=12;wheelCtx.stroke();
+}
+drawWheel();
+if(document.fonts&&document.fonts.ready)document.fonts.ready.then(drawWheel);
+document.getElementById('wheelList').innerHTML=wheelNames.map(n=>`<span>${n}</span>`).join('');
+let wheelBusy=false,wheelRotation=0;
+document.getElementById('spinWheel').addEventListener('click',()=>{
+ if(wheelBusy||!wheelNames.length)return;
+ wheelBusy=true;
+ const button=document.getElementById('spinWheel'),result=document.getElementById('wheelResult');
+ button.disabled=true;button.textContent='✦ گردونه در حال چرخش...';result.textContent='در حال انتخاب...';
+ const n=wheelNames.length,step=360/n,chosenIndex=Math.floor(Math.random()*n);
+ // نشانگر در بالای گردونه است؛ مرکز قطعه انتخابی را زیر نشانگر قرار می‌دهیم.
+ const centerAngle=-90+(chosenIndex+.5)*step;
+ const desired=(((-90-centerAngle)%360)+360)%360;
+ const currentMod=((wheelRotation%360)+360)%360;
+ const delta=(desired-currentMod+360)%360;
+ wheelRotation+=360*7+delta;
+ wheelDisc.style.transform=`rotate(${wheelRotation}deg)`;
+ setTimeout(()=>{
+  result.textContent=wheelNames[chosenIndex];
+  result.animate([{transform:'scale(.8)',opacity:.2},{transform:'scale(1.08)',opacity:1},{transform:'scale(1)',opacity:1}],{duration:650,easing:'cubic-bezier(.2,.8,.2,1)'});
+  button.disabled=false;button.textContent='✦ چرخاندن دوباره';wheelBusy=false;
+ },5350);
+});
+
+const cards=[...document.querySelectorAll('.game')],filters=[...document.querySelectorAll('.filter')],search=document.getElementById('gameSearch'),empty=document.getElementById('emptyState');
+let activeFilter='all';
+function applyFilters(){const q=search.value.trim().toLocaleLowerCase('fa');let shown=0;cards.forEach(card=>{const matchCat=activeFilter==='all'||card.dataset.category===activeFilter;const matchText=(card.dataset.name+' '+card.dataset.desc).toLocaleLowerCase('fa').includes(q);const visible=matchCat&&matchText;card.style.display=visible?'':'none';if(visible)shown++});empty.style.display=shown?'none':'block'}
+filters.forEach(btn=>btn.addEventListener('click',()=>{filters.forEach(x=>x.classList.remove('active'));btn.classList.add('active');activeFilter=btn.dataset.filter;applyFilters()}));
+search.addEventListener('input',applyFilters);
+const modal=document.getElementById('gameModal'),modalTitle=document.getElementById('modalTitle'),modalDesc=document.getElementById('modalDesc');
+/* جزئیات بازی‌ها اکنون در صفحه اختصاصی هر بازی نمایش داده می‌شوند. */
+function closeModal(){modal.classList.remove('show');document.body.style.overflow=''}
+document.getElementById('modalClose').addEventListener('click',closeModal);modal.addEventListener('click',e=>{if(e.target===modal)closeModal()});document.addEventListener('keydown',e=>{if(e.key==='Escape')closeModal()});
+const result=document.getElementById('randomResult');
+function pickRandom(){const pool=cards.filter(c=>c.style.display!=='none');const chosen=pool[Math.floor(Math.random()*pool.length)];if(chosen){result.textContent=chosen.dataset.name;result.style.animation='none';void result.offsetWidth;result.style.animation='pulse .5s ease'}}
+document.getElementById('randomBtn').addEventListener('click',pickRandom);document.getElementById('heroRandom').addEventListener('click',()=>{document.getElementById('games').scrollIntoView({behavior:'smooth'});setTimeout(pickRandom,350)});
+document.querySelectorAll('.faq-q').forEach(btn=>btn.addEventListener('click',()=>btn.parentElement.classList.toggle('open')));
+const observer=new IntersectionObserver(entries=>entries.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');observer.unobserve(e.target)}}),{threshold:.1});document.querySelectorAll('.reveal').forEach(el=>observer.observe(el));
+
+// ابزار پیشنهاد بازی بر اساس تعداد نفرات، زمان و سبک انتخابی
+const recommendationData=[
+{name:'جاسوس',category:'mystery',min:3,max:12,time:'short',label:'معمایی و نقش مخفی'},
+{name:'مافیا',category:'mystery',min:6,max:40,time:'long',label:'نقش مخفی و استدلال'},
+{name:'حدس شخصیت',category:'mystery',min:3,max:12,time:'short',label:'حدس و منطق'},
+{name:'۷ ثانیه‌ای',category:'speed',min:2,max:20,time:'short',label:'سرعتی و زمان‌دار'},
+{name:'بمب',category:'speed',min:3,max:16,time:'short',label:'سرعتی و زمان‌دار'},
+{name:'اسم‌فامیل سرعتی',category:'words',min:2,max:12,time:'medium',label:'کلمه و خلاقیت'},
+{name:'کلمه ممنوعه',category:'words',min:4,max:20,time:'medium',label:'کلمه و خلاقیت'},
+{name:'پانتومیم',category:'party',min:4,max:30,time:'medium',label:'تیمی و رقابتی'},
+{name:'جوکر',category:'party',min:4,max:16,time:'long',label:'چالش و رقابت'},
+{name:'خر در چمن',category:'words',min:4,max:16,time:'medium',label:'کلمه و خلاقیت'},
+{name:'حقیقت یا چالش',category:'party',min:3,max:15,time:'short',label:'دورهمی و گروهی'},
+{name:'کی بیشتر احتمال داره؟',category:'party',min:3,max:25,time:'short',label:'دورهمی و رأی‌گیری'}
+];
+document.getElementById('recommendGames').addEventListener('click',()=>{
+ const count=Number(document.getElementById('playerCount').value);
+ const duration=document.getElementById('gameDuration').value;
+ const mood=document.getElementById('gameMood').value;
+ const output=document.getElementById('recommendOutput');
+ const list=document.getElementById('recommendList');
+ const title=document.getElementById('recommendTitle');
+ if(!Number.isInteger(count)||count<2||count>40){title.textContent='لطفاً تعداد ۲ تا ۴۰ بازیکن وارد کنید.';list.innerHTML='';output.classList.add('show');return}
+ let matches=recommendationData.filter(g=>count>=g.min&&count<=g.max&&(mood==='any'||g.category===mood)&&(duration==='any'||g.time===duration));
+ if(matches.length<3){
+  const extra=recommendationData.filter(g=>count>=g.min&&count<=g.max&&!matches.includes(g));
+  matches=matches.concat(extra);
+ }
+ matches=matches.slice(0,4);
+ title.textContent=`برای ${count} نفر، این بازی‌ها را پیشنهاد می‌کنیم:`;
+ list.innerHTML=matches.length?matches.map((g,i)=>`<div class="recommend-item"><b>${i+1}. ${g.name}</b><span>${g.label}</span></div>`).join(''):'برای این تعداد نفرات پیشنهادی در فهرست پیدا نشد.';
+ output.classList.add('show');
+});
+document.getElementById('makeTeams').addEventListener('click',()=>{
+ const players=Number(document.getElementById('teamPlayers').value);
+ const teams=Number(document.getElementById('teamCount').value);
+ const output=document.getElementById('teamOutput');
+ const result=document.getElementById('teamResult');
+ if(!Number.isInteger(players)||players<2||players>40||teams<2||teams>5||teams>players){result.textContent='تعداد بازیکنان یا تیم‌ها را بررسی کنید. تعداد نفرات باید حداقل ۲ و حداکثر ۴۰ باشد و تعداد تیم‌ها از نفرات بیشتر نباشد.';output.classList.add('show');return}
+ const groups=Array.from({length:teams},()=>[]);
+ const order=Array.from({length:players},(_,i)=>i+1).sort(()=>Math.random()-.5);
+ order.forEach((n,i)=>groups[i%teams].push(n));
+ result.innerHTML=groups.map((group,i)=>`<strong>تیم ${i+1} (${group.length} نفر):</strong> ${group.map(n=>'بازیکن '+n).join('، ')}`).join('<br>');
+ output.classList.add('show');
+});
+
+</script>
+</body></html>
